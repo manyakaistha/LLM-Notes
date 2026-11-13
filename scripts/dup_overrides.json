@@ -1,0 +1,114 @@
+{
+ "generated_by": "scripts/sync_content.py",
+ "criterion": "exact duplicate: identical normalised stem text, options, shared context, correction notes and scan-image bytes (inventory + routing + bank text). Used only to hide repeats client-side; no record is removed from any bank.",
+ "groups": [
+  {
+   "anchors": [
+    "da5004_2024T1_ET_AN--q150",
+    "da5004_2024T1_ET_FN--q203"
+   ],
+   "weeks": [
+    4
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2024T1_ET_AN--q152",
+    "da5004_2024T1_ET_FN--q207"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2024T1_ET_AN--q155",
+    "da5004_2024T1_ET_FN--q210"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2025T2_ET_AN--q200",
+    "da5004_2025T2_ET_FN--q147"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q12",
+    "da5004_2026T2_ET_FN--q12"
+   ],
+   "weeks": [
+    4
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q15",
+    "da5004_2026T2_ET_FN--q15"
+   ],
+   "weeks": [
+    4
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q16",
+    "da5004_2026T2_ET_FN--q16"
+   ],
+   "weeks": [
+    4
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q17",
+    "da5004_2026T2_ET_FN--q17"
+   ],
+   "weeks": [
+    4
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q2",
+    "da5004_2026T2_ET_FN--q2"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q3",
+    "da5004_2026T2_ET_FN--q3"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q4",
+    "da5004_2026T2_ET_FN--q4"
+   ],
+   "weeks": [
+    1
+   ]
+  },
+  {
+   "anchors": [
+    "da5004_2026T1_ET_FN--q6",
+    "da5004_2026T2_ET_FN--q6"
+   ],
+   "weeks": [
+    4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2222 @@
+{
+ "counts": {
+  "1": 73,
+  "2": 65,
+  "3": 36,
+  "4": 67
+ },
+ "records": [
+  {
+   "id": "da5004_2024T1_ET_AN--q144",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-architecture"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q148",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q149",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q150",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy",
+    "w4-beam-search",
+    "w4-topk-temperature",
+    "w4-topp-nucleus"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q151",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q152",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q153",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q154",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q155",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q156",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q157",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q198",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-architecture-params"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q201",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q202",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q203",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy",
+    "w4-beam-search",
+    "w4-topk-temperature",
+    "w4-topp-nucleus"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q206",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q207",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q208",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q209",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q210",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q211",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q212",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q184",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q185",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q186",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q187",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q189",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q190",
+   "week": 2,
+   "topic_ids": [
+    "w2-cross-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q192",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q193",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q194",
+   "week": 3,
+   "topic_ids": [
+    "w3-finetuning",
+    "w3-pretraining-objective"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q195",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy",
+    "w4-beam-search",
+    "w4-topk-temperature",
+    "w4-topp-nucleus"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q196",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q197",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q1_NA--q198",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q135",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q176",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q177",
+   "week": 3,
+   "topic_ids": [
+    "w3-pretraining-objective"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q178",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy",
+    "w4-beam-search",
+    "w4-topk-temperature"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q184",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q191",
+   "week": 2,
+   "topic_ids": [
+    "w2-full-transformer",
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q193",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-architecture"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q189",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q190",
+   "week": 2,
+   "topic_ids": [
+    "w2-full-transformer",
+    "w2-teacher-forcing"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q194",
+   "week": 3,
+   "topic_ids": [
+    "w3-finetuning",
+    "w3-pretraining-objective"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q196",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q199",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q275",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q276",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm",
+    "w2-positional-encoding"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q277",
+   "week": 2,
+   "topic_ids": [
+    "w2-decoder-output-and-params"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q278",
+   "week": 2,
+   "topic_ids": [
+    "w2-decoder-output-and-params"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q279",
+   "week": 2,
+   "topic_ids": [
+    "w2-decoder-output-and-params"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q280",
+   "week": 2,
+   "topic_ids": [
+    "w2-decoder-output-and-params"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q281",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q282",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q283",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q284",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q285",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q286",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q287",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q288",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q289",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q290",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q291",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q292",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q1_NA--q293",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q104",
+   "week": 2,
+   "topic_ids": [
+    "w2-cross-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q105",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q106",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q107",
+   "week": 1,
+   "topic_ids": [
+    "w1-seq2seq-bottleneck"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q108",
+   "week": 3,
+   "topic_ids": [
+    "w3-finetuning",
+    "w3-gpt1-architecture"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q109",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q110",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search",
+    "w4-topk-temperature",
+    "w4-topp-nucleus",
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q111",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q112",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q113",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q114",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q115",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q116",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q117",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q118",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q119",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q120",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q1_NA--q121",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q193",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q198",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q199",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q200",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q141",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy",
+    "w4-beam-search",
+    "w4-topk-temperature",
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q142",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm",
+    "w2-training-tricks"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q143",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature",
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q145",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q146",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q147",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q135",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q136",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q137",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning",
+    "w4-bert-mlm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q138",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q139",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q140",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q141",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-architecture"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q142",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q143",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus",
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q144",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q145",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q146",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q147",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q148",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product",
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q149",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q150",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q151",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q152",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q153",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q154",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q1_NA--q155",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q2",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q3",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q5",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q6",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q15",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q17",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q20",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q23",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q24",
+   "week": 3,
+   "topic_ids": [
+    "w3-pretraining-objective"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q25",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q26",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q2",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q3",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q4",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q6",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q8",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q18",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q23",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q24",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q25",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv",
+    "w1-scaled-dot-product",
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q173",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q174",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q175",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q176",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q177",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q178",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q179",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q180",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q181",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q182",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q183",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q184",
+   "week": 2,
+   "topic_ids": [
+    "w2-full-transformer"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q185",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q186",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q187",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q188",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q189",
+   "week": 3,
+   "topic_ids": [
+    "w3-pretraining-objective"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q190",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q1_NA--q191",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q1_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q110",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q113",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q115",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q127",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q128",
+   "week": 2,
+   "topic_ids": [
+    "w2-cross-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q2",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q8",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q10",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q11",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q14",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q3",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q4",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q6",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q12",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q15",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q16",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q17",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q3",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q4",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q5",
+   "week": 2,
+   "topic_ids": [
+    "w2-cross-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q6",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q7",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q8",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q9",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q10",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q11",
+   "week": 2,
+   "topic_ids": [
+    "w2-cross-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q12",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q13",
+   "week": 1,
+   "topic_ids": [
+    "w1-bahdanau-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q14",
+   "week": 1,
+   "topic_ids": [
+    "w1-bahdanau-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q15",
+   "week": 1,
+   "topic_ids": [
+    "w1-bahdanau-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q16",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q17",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q18",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q19",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q1_NA--q20",
+   "week": 3,
+   "topic_ids": [
+    "w3-gpt1-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q3",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-mlm"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q4",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-mlm"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q8",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q9",
+   "week": 1,
+   "topic_ids": [
+    "w1-seq2seq-bottleneck"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q12",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q13",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q14",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q17",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q18",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-architecture-params"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q3",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q4",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q5",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q6",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q9",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q10",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q18",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q19",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q3",
+   "week": 1,
+   "topic_ids": [
+    "w1-encoder-parameter-count"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q4",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q6",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-nsp-inputs"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q12",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q15",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q16",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q17",
+   "week": 4,
+   "topic_ids": [
+    "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q2",
+   "week": 1,
+   "topic_ids": [
+    "w1-bahdanau-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q3",
+   "week": 1,
+   "topic_ids": [
+    "w1-scaled-dot-product"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q4",
+   "week": 1,
+   "topic_ids": [
+    "w1-self-attention-qkv"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q5",
+   "week": 1,
+   "topic_ids": [
+    "w1-multi-head-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q6",
+   "week": 1,
+   "topic_ids": [
+    "w1-ffn-encoder-stack"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q7",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q8",
+   "week": 2,
+   "topic_ids": [
+    "w2-positional-encoding"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q9",
+   "week": 2,
+   "topic_ids": [
+    "w2-teacher-forcing"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q10",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q11",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q12",
+   "week": 3,
+   "topic_ids": [
+    "w3-language-modelling"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q13",
+   "week": 3,
+   "topic_ids": [
+    "w3-causal-lm"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q14",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q15",
+   "week": 4,
+   "topic_ids": [
+    "w4-exhaustive-greedy"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q16",
+   "week": 4,
+   "topic_ids": [
+    "w4-topk-temperature"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q1_NA--q17",
+   "week": 4,
+   "topic_ids": [
+    "w4-beam-search"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q1_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q2",
+   "week": 2,
+   "topic_ids": [
+    "w2-residual-layernorm"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q3",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q4",
+   "week": 2,
+   "topic_ids": [
+    "w2-full-transformer"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q5",
+   "week": 2,
+   "topic_ids": [
+    "w2-masked-self-attention"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q8",
+   "week": 3,
+   "topic_ids": [
+    "w3-task-input-formats"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q9",
+   "week": 3,
+   "topic_ids": [
+    "w3-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q10",
+   "week": 4,
+   "topic_ids": [
+    "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  }
+ ]
+}

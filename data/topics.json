@@ -1,0 +1,148 @@
+{
+ "weeks": {
+  "1": {
+   "title": "From Sequence Models to Transformers: Multi-Headed Self-Attention & Cross-Attention",
+   "topics": [
+    {
+     "id": "w1-seq2seq-bottleneck",
+     "name": "Seq2seq and the RNN bottleneck"
+    },
+    {
+     "id": "w1-bahdanau-attention",
+     "name": "Bahdanau (additive) attention"
+    },
+    {
+     "id": "w1-self-attention-qkv",
+     "name": "Self-attention and Q/K/V projections"
+    },
+    {
+     "id": "w1-scaled-dot-product",
+     "name": "Scaled dot-product attention and the sqrt(d_k) factor"
+    },
+    {
+     "id": "w1-multi-head-attention",
+     "name": "Multi-head attention and W^O"
+    },
+    {
+     "id": "w1-ffn-encoder-stack",
+     "name": "Position-wise FFN and the encoder layer/stack"
+    },
+    {
+     "id": "w1-encoder-parameter-count",
+     "name": "Parameter counting for the encoder"
+    }
+   ]
+  },
+  "2": {
+   "title": "Completing the Transformer: Decoder, Masked & Cross-Attention, Positional Encoding, LayerNorm, Residuals, Training",
+   "topics": [
+    {
+     "id": "w2-teacher-forcing",
+     "name": "Teacher forcing"
+    },
+    {
+     "id": "w2-masked-self-attention",
+     "name": "Masked (causal) self-attention"
+    },
+    {
+     "id": "w2-cross-attention",
+     "name": "Cross-attention (encoder-decoder attention)"
+    },
+    {
+     "id": "w2-decoder-output-and-params",
+     "name": "Decoder output layer and decoder parameter counts"
+    },
+    {
+     "id": "w2-positional-encoding",
+     "name": "Sinusoidal positional encoding"
+    },
+    {
+     "id": "w2-residual-layernorm",
+     "name": "Residual connections, LayerNorm vs BatchNorm"
+    },
+    {
+     "id": "w2-training-tricks",
+     "name": "Training tricks: label smoothing, warm-up schedule, dropout"
+    },
+    {
+     "id": "w2-full-transformer",
+     "name": "The full Transformer data flow"
+    }
+   ]
+  },
+  "3": {
+   "title": "Language Modelling, GPT, and the Pre-train / Fine-tune Paradigm",
+   "topics": [
+    {
+     "id": "w3-language-modelling",
+     "name": "Language-modelling objective, chain rule and perplexity"
+    },
+    {
+     "id": "w3-model-parameterisations",
+     "name": "Ways to parameterise a language model"
+    },
+    {
+     "id": "w3-causal-lm",
+     "name": "Causal language modelling with a decoder-only stack"
+    },
+    {
+     "id": "w3-gpt1-architecture",
+     "name": "GPT-1 architecture and pre-train/fine-tune paradigm"
+    },
+    {
+     "id": "w3-gpt1-parameter-count",
+     "name": "GPT-1 parameter count (117M)"
+    },
+    {
+     "id": "w3-pretraining-objective",
+     "name": "Pre-training objective and teacher forcing"
+    },
+    {
+     "id": "w3-finetuning",
+     "name": "Fine-tuning GPT and the fine-tuning loss"
+    },
+    {
+     "id": "w3-task-input-formats",
+     "name": "Task-specific input transformations"
+    }
+   ]
+  },
+  "4": {
+   "title": "Decoding Strategies & BERT (Bidirectional Encoder Representations)",
+   "topics": [
+    {
+     "id": "w4-exhaustive-greedy",
+     "name": "Exhaustive and greedy search"
+    },
+    {
+     "id": "w4-beam-search",
+     "name": "Beam search and length normalisation"
+    },
+    {
+     "id": "w4-topk-temperature",
+     "name": "Top-k sampling and temperature"
+    },
+    {
+     "id": "w4-topp-nucleus",
+     "name": "Top-p (nucleus) sampling and repetition issues"
+    },
+    {
+     "id": "w4-bert-mlm",
+     "name": "BERT masked language modelling (80/10/10)"
+    },
+    {
+     "id": "w4-bert-nsp-inputs",
+     "name": "NSP, [CLS]/[SEP] and the three input embeddings"
+    },
+    {
+     "id": "w4-bert-architecture-params",
+     "name": "BERT sizes and parameter counts"
+    },
+    {
+     "id": "w4-bert-finetuning",
+     "name": "BERT fine-tuning heads and GPT vs BERT"
+    }
+   ]
+  }
+ }
+}
