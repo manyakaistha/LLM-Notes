@@ -33,16 +33,19 @@ CONTENT = ROOT / "content"
 ASSETS = ROOT / "site-assets"
 DATA = ROOT / "data"
 SITE_NAME = "Large Language Models"
-COURSE = "DA5004 paper series · Weeks 1–4"
+COURSE = "DA5004 · Weeks 1–8 · Week 6 has no teaching"
 REPO_URL = "https://github.com/manyakaistha/LLM-Notes"
-WEEKS = (1, 2, 3, 4)
-EXPECTED = {1: 73, 2: 65, 3: 36, 4: 67}
+WEEKS = (1, 2, 3, 4, 5, 7, 8)
+EXPECTED = {1: 73, 2: 64, 3: 36, 4: 67, 5: 70, 7: 49, 8: 37}
 
 WEEK_HERO = {
     1: ("Every token<br>looks at every token.", "Query. Key. Value."),
     2: ("Masks, positions<br>and the full Transformer.", "Mask. Cross-attend. Normalise."),
     3: ("Predict the<br>next token.", "Chain rule. GPT-1. Fine-tune."),
     4: ("Choosing words,<br>reading both ways.", "Beam. Sample. BERT."),
+    5: ("Turn text<br>into tokens.", "BPE. WordPiece. Unigram."),
+    7: ("Corrupt, reconstruct,<br>transfer.", "GPT-2. BART. T5."),
+    8: ("Capacity meets<br>good data.", "Scale. Filter. Deduplicate."),
 }
 THEMES = [
     ("paper", "Paper", "#f3eee4", "#e7462b"),
@@ -103,7 +106,7 @@ def load_pages() -> dict[str, Page]:
 
 
 # ----------------------------------------------------------------------------- markdown prep
-CODE_SPLIT = re.compile(r"(^```.*?^```[ \t]*$|^~~~.*?^~~~[ \t]*$|`[^`\n]+`)", re.S | re.M)
+CODE_SPLIT = re.compile(r"(^````.*?^````[ \t]*$|^```(?!`).*?^```[ \t]*$|^~~~.*?^~~~[ \t]*$|`[^`\n]+`)", re.S | re.M)
 WIKILINK = re.compile(r"\[\[([^\]\|\\#]+?)(#[^\]\|\\]*)?(?:\\?\|([^\]]*))?\]\]")
 LIST_ITEM = re.compile(r"^(\s{0,3})([-*+]|\d{1,3}[.)])\s+\S")
 
@@ -116,13 +119,18 @@ def outside_code(text: str, fn) -> str:
 def fix_lists(text: str) -> str:
     """Python-Markdown needs a blank line before a list; Obsidian/Docsify do not (also inside callouts/blockquotes)."""
     out: list[str] = []
-    in_fence = False
+    fence = None
     for line in text.split("\n"):
-        if re.match(r"^\s*(```|~~~)", line):
-            in_fence = not in_fence
+        marker = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if marker:
+            token = marker.group(1)
+            if fence is None:
+                fence = token
+            elif token[0] == fence[0] and len(token) >= len(fence):
+                fence = None
             out.append(line)
             continue
-        if not in_fence and out:
+        if fence is None and out:
             qm = re.match(r"^((?:>\s?)+)(.*)$", line)
             if qm:
                 prefix, rest = qm.group(1), qm.group(2)
@@ -300,6 +308,8 @@ def nav_model(pages: dict[str, Page]):
 
     groups = []
     start = [("START HERE", "Home", "index.html"),
+             ("WEEKS 5–8", "New notes &amp; PYQ revision hub", "weeks-5-8-pyq-index.html"),
+             ("SOURCE CAVEATS", "Answer review ledger", "weeks-5-8-needs-review.html"),
              ("STUDY ROUTE", "Exam study route", "exam-study-guide.html"),
              ("QUESTIONS BY TOPIC", "Past-paper topics", "past-paper-topics.html"),
              ("ALL PAPERS", "Paper &amp; question index", "exam-question-index.html"),
@@ -354,7 +364,7 @@ def render_nav(groups, current_out: str) -> str:
 
 
 def reading_sequence(pages: dict[str, Page]) -> list[str]:
-    seq = ["index.html", "exam-study-guide.html", "past-paper-topics.html", "exam-question-index.html",
+    seq = ["index.html", "weeks-5-8-pyq-index.html", "weeks-5-8-needs-review.html", "exam-study-guide.html", "past-paper-topics.html", "exam-question-index.html",
            "archive-later-weeks.html", "Knowledge-Map.html", "how-this-was-checked.html"]
     if "eli12/eli12-start.md" in pages:
         seq.append("eli12/eli12-start.html")
@@ -668,8 +678,9 @@ def home_article(pages: dict[str, Page]) -> str:
 """
     return f"""
 <h1>Large Language Models: Notes &amp; Past Papers</h1>
-<p>Weeks 1 to 4 of the DA5004 paper series in one place: rigorous notes with runnable code and figures, beginner-friendly exam guides, and the past-year questions with scanned stems and worked answers. Use <strong>Ask AI</strong> on any page, section or selected passage to get an ELI15 explanation.</p>
-<div class="hero-stats"><div><b>4</b><span>weeks of notes</span></div><div><b>{s['occ']}</b><span>past-paper questions</span></div><div><b>{s['topics']}</b><span>topics tracked</span></div><div><b>{s['papers']}</b><span>exam papers archived</span></div><div><b>{s['concepts']}</b><span>concept notes</span></div><div><b>{s['figures']}</b><span>figures</span></div></div>
+<p>Weeks 1–5, 7 and 8 of the DA5004 paper series: rigorous notes with runnable code and figures, plain-language guides, and past-year questions with scanned stems and worked answers. Week 6 has no taught content. Use <strong>Ask AI</strong> on any page, section or selected passage to get an explanation.</p>
+<div class="hero-stats"><div><b>{len(WEEKS)}</b><span>weeks of notes</span></div><div><b>{s['occ']}</b><span>past-paper questions</span></div><div><b>{s['topics']}</b><span>topics tracked</span></div><div><b>{s['papers']}</b><span>exam papers archived</span></div><div><b>{s['concepts']}</b><span>concept notes</span></div><div><b>{s['figures']}</b><span>figures</span></div></div>
+<div class="callout callout-tip"><span class="callout-title">New: weeks 5–8 revision</span><p><a href="weeks-5-8-pyq-index.html">Open the revision hub</a> for tokenisation, GPT-2/BART/T5, scaling laws and data pipelines, with 156 topic-classified PYQ occurrences. <a href="weeks-5-8-needs-review.html">Source conflicts and answer qualifications</a> stay visible.</p></div>
 <h2>Start with a question you want to answer</h2>
 <div class="resource-list">
 <a class="resource-card" href="past-paper-topics.html"><span class="resource-meta">Questions by topic</span><h2>Find every question on a topic</h2><p>Scaled dot-product attention, masked self-attention, parameter counting, beam search, top-p sampling, BERT masking and more. Each topic links to every paper that tested it, with the worked answer; filter by year or hide repeated questions.</p><span class="resource-action">Browse past-paper topics →</span></a>
@@ -680,7 +691,7 @@ def home_article(pages: dict[str, Page]) -> str:
 <h2>Reference</h2>
 <ul>
 <li><a href="exam-question-index.html">Paper and question index</a>: all {s['papers']} exam papers and how every question was routed.</li>
-<li><a href="archive-later-weeks.html">Archive: later-week questions</a>: questions outside Weeks 1 to 4, with their routing reason and a link to the extracted paper.</li>
+<li><a href="archive-later-weeks.html">Uncovered and unclassified questions</a>: records outside the published weeks, with their routing reason and a link to the extracted paper.</li>
 <li><a href="Knowledge-Map.html">Knowledge map</a>: how the concepts connect.</li>
 <li><a href="how-this-was-checked.html">How this was checked</a>: verification of routing, question banks and links.</li>
 </ul>
@@ -800,7 +811,7 @@ def main() -> int:
             errors.append(f"home: broken link {href}")
     (out / "index.html").write_text(
         shell(page_out="index.html", title="Large Language Models: Notes & Past Papers",
-              description="Large Language Models notes (Weeks 1 to 4), exam-focused guides and every routed DA5004 past-year question with a worked answer.",
+              description="Large Language Models notes for weeks 1–5, 7 and 8, revision guides and source-linked DA5004 past-year questions.",
               article=str(soup), nav_html=render_nav(groups, "index.html"), kicker=COURSE,
               hero_title="From tokens<br>to Transformers.", hero_caption="Attend. Predict. Decode.",
               topline='<span>Large Language Models · Student resources</span><a href="past-paper-topics.html">Questions by topic ↗</a>',

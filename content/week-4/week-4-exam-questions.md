@@ -569,46 +569,6 @@ If we use top-k sampling with k=2 at timestep 1, what is the normalized probabil
 
 
 
-## Answer key
-
-| Source question | Source identity | Correct answer | PDF pages |
-| :--- | :--- | :--- | :--- |
-| 135 | 6406531279474 | All at once (in parallel) | 2 |
-| 136 | 6406531279475 | Normalize attention scores to a probability distribution | 3 |
-| 137 | 6406531279476 | GPT uses Causal Language Modeling, BERT uses Masked Language Modeling | 3 |
-| 138 | 6406531279477 | It increases the diversity of the generated text but may reduce coherence if K is too large. | 3 |
-| 139 | 6406531279478 | They help in training deep networks by enabling gradient flow. | 4 |
-| 140 | 6406531279479 | The model only attends to past and current tokens during training.; The model is trained by predicting the next token in a sequence. | 4 |
-| 141 | 6406531279480 | Transformers process input sequences in parallel, enabling faster training.; Large transformer models can be fine-tuned for various NLP tasks using a single pre-trained model. | 4 |
-| 142 | 6406531279481 | [CLS] token at the beginning of input.; [SEP] token to separate sentence A and sentence B.; Segment embeddings to distinguish sentence A and sentence B. | 5 |
-| 143 | 6406531279482 | It samples from the smallest set of tokens whose cumulative probability exceeds p. | 5 |
-| 144 | 6406531279483 | 1.98 to 2.08 | 6 |
-| 145 | 6406531279484 | 0.81 to 0.87 | 7 |
-| 146 | 6406531279485 | 0.9 to 1.1 | 7 |
-| 147 | 6406531279487 | $$\begin{bmatrix} 0 & 0 \\ 6 & 12 \end{bmatrix}$$ | 9, 10 |
-| 148 | 6406531279488 | $$\begin{bmatrix} 1.34 & 2.23 \\ 0.66 & 4.77 \end{bmatrix}$$ | 10 |
-| 149 | 6406531279489 | $$\begin{bmatrix} 0.00 & 0.00 \\ 3.00 & 6.00 \\ 1.34 & 2.23 \\ 0.66 & 4.77 \end{bmatrix}$$ | 10, 11 |
-| 150 | 6406531279491 | 36 | 12, 13 |
-| 151 | 6406531279492 | 8 | 13 |
-| 152 | 6406531279493 | 8 | 13 |
-| 153 | 6406531279495 | 216 | 14 |
-| 154 | 6406531279496 | 7776 | 14, 15 |
-| 155 | 6406531279497 | 0.41 | 15 |
-
-## Extraction notes
-
-**Status:** verified
-**Count reconciliation:** Section 8 declares 16 questions and 50 marks. The 16 portal question units correspond to 1 administrative subject-confirmation question (Question 134, 0 marks), 12 standalone academic questions (Questions 135-139 [5 MCQs x 2 = 10 marks], Questions 140-143 [4 MSQs x 3 = 12 marks], Questions 144-146 [3 SAs x 3 = 9 marks]), and 3 comprehension blocks (Questions 147-149 [3+3+2 = 8 marks], Questions 150-152 [1+2+3 = 6 marks], and Questions 153-155 [2+1+2 = 5 marks]). Total academic questions reconcile to exactly 21 (12 standalone + 9 comprehension subquestions). Marks sum to 10 + 12 + 9 + 8 + 6 + 5 = 50, matching the declared Section Marks of 50.
-
-
-**Excluded source entries:**
-
-- {"classification": "out-of-scope-section", "page": 1, "bbox": [0.0, 0.0, 595.3, 491.39], "reason": "Preceding section exam content (options 6406534313773 to 6406534313775, and Question 133) prior to Section 8 LLM header", "identity": "preceding-section"}
-- {"classification": "subject-confirmation", "page": 2, "bbox": [22.87, 80.0, 580.0, 280.0], "reason": "Administrative subject confirmation asking candidate to confirm subject and cross check hall ticket", "identity": "134"}
-- {"classification": "out-of-scope-section", "page": 15, "bbox": [0.0, 406.5, 595.3, 841.9], "reason": "Subsequent Section 9 DL(CV) exam header terminating LLM section", "identity": "following-section-9"}
-
-
-
 #### Worked answer
 
 **Final answer:** 0.23/(0.33+0.23) ≈ 0.411.
@@ -1052,42 +1012,6 @@ Use Top-k sampling at timestep t = 4 and k = 3. Compute the renormalized probabi
 Consider the sequence "the castle was abandoned". What is the minimum beam width required to guarantee that this sequence is retained during beam search at timestep t = 4 ?
 
 
-
-
-
-## Answer key
-
-| Source question | Source identity | Correct answer | PDF pages |
-| :--- | :--- | :--- | :--- |
-| 2 | 6406532166233 | A, C | 2 |
-| 3 | 6406532166235 | 4 | 3 |
-| 4 | 6406532166236 | A | 3 |
-| 5 | 6406532166237 | 144 | 4 |
-| 6 | 6406532166238 | 32768 | 4 |
-| 7 | 6406532166239 | 8128 | 4, 5 |
-| 8 | 6406532166240 | 256 | 5 |
-| 9 | 6406532166241 | B | 5, 6 |
-| 10 | 6406532166243 | 0.17 to 0.19 | 6, 7 |
-| 11 | 6406532166244 | C | 7 |
-| 12 | 6406532166245 | -1 | 7 |
-| 13 | 6406532166246 | A, B, E | 7, 8 |
-| 14 | 6406532166248 | 0.004 to 0.0055 | 8, 9 |
-| 15 | 6406532166249 | 400 | 9 |
-| 16 | 6406532166250 | 0.410 to 0.414 | 9 |
-| 17 | 6406532166251 | 5 | 9, 10 |
-
-## Extraction notes
-
-**Status:** verified
-**Count reconciliation:** Section 1 (LLM) declares 11 questions and 50 marks. The 11 portal containers comprise 1 administrative subject-confirmation entry (Question 1, 0 marks, excluded), 7 standalone academic questions (Question 2: 4 marks, Question 5: 4 marks, Question 6: 4 marks, Question 7: 4 marks, Question 8: 4 marks, Question 9: 4 marks, Question 13: 3 marks; total standalone = 27 marks), and 3 comprehension portal containers (Comprehension 6406532166234 covering Q3: 3 marks, Q4: 3 marks; Comprehension 6406532166242 covering Q10: 3 marks, Q11: 3 marks, Q12: 2 marks; Comprehension 6406532166247 covering Q14: 2 marks, Q15: 2 marks, Q16: 3 marks, Q17: 2 marks; total comprehension = 6 + 8 + 9 = 23 marks). The total academic questions reconcile to exactly 16 (7 standalone + 9 comprehension subquestions). The marks sum to 27 + 23 = 50 marks, exactly reconciling the declared Section Marks of 50. The 11 declared questions correspond exactly to the 11 portal containers (1 confirmation + 7 standalone + 3 comprehension blocks).
-
-- Exam section 1 LLM runs from physical page 1 to page 10.
-- Comprehension passages ctx-3-4, ctx-10-12, and ctx-14-17 provide shared context for subquestions (3 to 4), (10 to 12), and (14 to 17) respectively.
-- All formulas, projection matrices, probability tree diagrams, and vocabulary decoding tables were verified against source rasters with high-resolution crops at 288 DPI.
-
-**Excluded source entries:**
-
-- {"classification": "subject-confirmation", "page": 1, "bbox": [22.87, 750.0, 580.0, 841.9], "reason": "Administrative subject confirmation asking candidate to confirm subject and cross check hall ticket", "identity": "1"}
 
 
 

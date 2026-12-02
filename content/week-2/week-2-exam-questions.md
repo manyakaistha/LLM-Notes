@@ -16,7 +16,7 @@ tags:
 
 **Navigation:** [Previous bank](../week-1/week-1-exam-questions.md) · [Week 2 notes](week-2-notes.md) · [Knowledge Map](../Knowledge-Map.md) · [Next bank](../week-3/week-3-exam-questions.md) · [Previous notes](../week-1/week-1-notes.md) · [Next notes](../week-3/week-3-notes.md)
 
-**Coverage:** 65 routed occurrences; 64 distinct stems; by type MCQ 26, MSQ 8, SA 31; by exam Q1 43, Q2 8, ET 14.
+**Coverage:** 64 routed paper occurrences. The model-design survey question 2025 T2 End Term FN Q142 is now classified in Week 8.
 
 **Answer provenance:** Answers were derived by the study team (Terra/Luna agents); they are not official keys. `verified_by_code: true` means a numerical/code-based check was run for that answer; `false` means no such code verification is claimed. Status and any source ambiguity are stated with each solution.
 
@@ -40,8 +40,8 @@ The checklist includes every topic named for this week in `sources/topics.json`.
 | Cross-attention (encoder-decoder attention) | 5 | [2024T1 Q1 NA Q190](week-2-exam-questions.md#da5004_2024T1_Q1_NA--q190) · [2025T1 Q1 NA Q104](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q104) · [2025T3 Q2 NA Q128](week-2-exam-questions.md#da5004_2025T3_Q2_NA--q128) · [2026T1 Q1 NA Q5](week-2-exam-questions.md#da5004_2026T1_Q1_NA--q5) · [2026T1 Q1 NA Q11](week-2-exam-questions.md#da5004_2026T1_Q1_NA--q11) |
 | Decoder output layer and decoder parameter counts | 4 | [2024T3 Q1 NA Q277](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q277) · [2024T3 Q1 NA Q278](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q278) · [2024T3 Q1 NA Q279](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q279) · [2024T3 Q1 NA Q280](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q280) |
 | Sinusoidal positional encoding | 11 | [2024T1 Q1 NA Q184](week-2-exam-questions.md#da5004_2024T1_Q1_NA--q184) · [2024T1 Q1 NA Q185](week-2-exam-questions.md#da5004_2024T1_Q1_NA--q185) · [2024T3 Q1 NA Q276](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q276) · [2024T3 Q1 NA Q293](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q293) · [2025T1 Q1 NA Q111](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q111) · [2025T2 Q1 NA Q144](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q144) · [2025T3 Q1 NA Q174](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q174) · [2026T1 ET AN Q14](week-2-exam-questions.md#da5004_2026T1_ET_AN--q14) · [2026T1 Q1 NA Q12](week-2-exam-questions.md#da5004_2026T1_Q1_NA--q12) · [2026T2 ET AN Q3](week-2-exam-questions.md#da5004_2026T2_ET_AN--q3) · [2026T2 Q1 NA Q8](week-2-exam-questions.md#da5004_2026T2_Q1_NA--q8) |
-| Residual connections, LayerNorm vs BatchNorm | 21 | [2024T3 Q1 NA Q276](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q276) · [2024T3 Q1 NA Q281](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q281) · [2024T3 Q1 NA Q282](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q282) · [2024T3 Q1 NA Q283](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q283) · [2024T3 Q1 NA Q284](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q284) · [2025T1 Q1 NA Q114](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q114) · [2025T1 Q1 NA Q115](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q115) · [2025T1 Q1 NA Q116](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q116) · [2025T1 Q1 NA Q117](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q117) · [2025T2 ET FN Q142](week-2-exam-questions.md#da5004_2025T2_ET_FN--q142) · [2025T2 Q1 NA Q139](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q139) · [2025T2 Q1 NA Q150](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q150) · [2025T2 Q1 NA Q151](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q151) · [2025T2 Q1 NA Q152](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q152) · [2025T3 ET AN Q3](week-2-exam-questions.md#da5004_2025T3_ET_AN--q3) · [2025T3 ET FN Q2](week-2-exam-questions.md#da5004_2025T3_ET_FN--q2) · [2025T3 Q1 NA Q179](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q179) · [2025T3 Q2 NA Q127](week-2-exam-questions.md#da5004_2025T3_Q2_NA--q127) · [2026T1 Q2 NA Q12](week-2-exam-questions.md#da5004_2026T1_Q2_NA--q12) · [2026T2 ET AN Q6](week-2-exam-questions.md#da5004_2026T2_ET_AN--q6) · [2026T2 Q2 NA Q2](week-2-exam-questions.md#da5004_2026T2_Q2_NA--q2) |
-| Training tricks: label smoothing, warm-up schedule, dropout | 1 | [2025T2 ET FN Q142](week-2-exam-questions.md#da5004_2025T2_ET_FN--q142) |
+| Residual connections, LayerNorm vs BatchNorm | 21 | [2024T3 Q1 NA Q276](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q276) · [2024T3 Q1 NA Q281](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q281) · [2024T3 Q1 NA Q282](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q282) · [2024T3 Q1 NA Q283](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q283) · [2024T3 Q1 NA Q284](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q284) · [2025T1 Q1 NA Q114](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q114) · [2025T1 Q1 NA Q115](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q115) · [2025T1 Q1 NA Q116](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q116) · [2025T1 Q1 NA Q117](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q117) · [2025T2 ET FN Q142](../week-8/week-8-exam-questions.md#da5004_2025T2_ET_FN--q142) · [2025T2 Q1 NA Q139](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q139) · [2025T2 Q1 NA Q150](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q150) · [2025T2 Q1 NA Q151](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q151) · [2025T2 Q1 NA Q152](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q152) · [2025T3 ET AN Q3](week-2-exam-questions.md#da5004_2025T3_ET_AN--q3) · [2025T3 ET FN Q2](week-2-exam-questions.md#da5004_2025T3_ET_FN--q2) · [2025T3 Q1 NA Q179](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q179) · [2025T3 Q2 NA Q127](week-2-exam-questions.md#da5004_2025T3_Q2_NA--q127) · [2026T1 Q2 NA Q12](week-2-exam-questions.md#da5004_2026T1_Q2_NA--q12) · [2026T2 ET AN Q6](week-2-exam-questions.md#da5004_2026T2_ET_AN--q6) · [2026T2 Q2 NA Q2](week-2-exam-questions.md#da5004_2026T2_Q2_NA--q2) |
+| Training tricks: label smoothing, warm-up schedule, dropout | 1 | [2025T2 ET FN Q142](../week-8/week-8-exam-questions.md#da5004_2025T2_ET_FN--q142) |
 | The full Transformer data flow | 4 | [2024T3 ET AN Q191](week-2-exam-questions.md#da5004_2024T3_ET_AN--q191) · [2024T3 ET FN Q190](week-2-exam-questions.md#da5004_2024T3_ET_FN--q190) · [2025T3 Q1 NA Q184](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q184) · [2026T2 Q2 NA Q4](week-2-exam-questions.md#da5004_2026T2_Q2_NA--q4) |
 
 ## Question navigator
@@ -78,7 +78,7 @@ The checklist includes every topic named for this week in `sources/topics.json`.
 | 2025T1_Q1_NA | [2025 T1 Quiz 1 NA, Q116](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q116) | w2-residual-layernorm | derived |
 | 2025T1_Q1_NA | [2025 T1 Quiz 1 NA, Q117](week-2-exam-questions.md#da5004_2025T1_Q1_NA--q117) | w2-residual-layernorm | derived |
 | 2025T2_ET_AN | [2025 T2 End Term AN, Q193](week-2-exam-questions.md#da5004_2025T2_ET_AN--q193) | w2-masked-self-attention | derived |
-| 2025T2_ET_FN | [2025 T2 End Term FN, Q142](week-2-exam-questions.md#da5004_2025T2_ET_FN--q142) | w2-residual-layernorm, w2-training-tricks | derived |
+| 2025T2_ET_FN | [2025 T2 End Term FN, Q142](../week-8/week-8-exam-questions.md#da5004_2025T2_ET_FN--q142) | w2-residual-layernorm, w2-training-tricks | derived |
 | 2025T2_Q1_NA | [2025 T2 Quiz 1 NA, Q139](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q139) | w2-residual-layernorm | derived |
 | 2025T2_Q1_NA | [2025 T2 Quiz 1 NA, Q144](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q144) | w2-positional-encoding | derived |
 | 2025T2_Q1_NA | [2025 T2 Quiz 1 NA, Q150](week-2-exam-questions.md#da5004_2025T2_Q1_NA--q150) | w2-residual-layernorm | derived |
@@ -167,7 +167,9 @@ What is the sum of the elements in the embedding vector $P_5$?
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 #### Shared context
 
@@ -219,7 +221,9 @@ What is the sum of the elements in the 3-rd token, $h_3 \in H$
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2024T1_Q1_NA--q190"></a>
 ### 2024 T1 Quiz 1 NA, Q190
@@ -277,7 +281,9 @@ Let $R_E \in \mathbb{R}^{T_1 \times d_{model}}$ be the representation from the t
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2024T1_Q1_NA--q192"></a>
 ### 2024 T1 Quiz 1 NA, Q192
@@ -325,7 +331,9 @@ Choose the correct statements
 
 **verified_by_code:** `false` — No numeric checker path; answer remains explicitly ambiguous.
 
+
 ---
+
 
 <a id="da5004_2024T1_Q1_NA--q196"></a>
 ### 2024 T1 Quiz 1 NA, Q196
@@ -361,7 +369,9 @@ The attention score matrix given in Table 1 is appropriate for the causal langua
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2024T1_Q1_NA--q197"></a>
 ### 2024 T1 Quiz 1 NA, Q197
@@ -382,7 +392,9 @@ Assume the time step starts from t = 0 and ends at t = 6. Suppose the model is a
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q275"></a>
 ### 2024 T3 Quiz 1 NA, Q275
@@ -413,7 +425,9 @@ Teacher forcing for training an transformer model is:
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q276"></a>
 ### 2024 T3 Quiz 1 NA, Q276
@@ -461,7 +475,9 @@ Choose the correct statements regarding transformer architecture:
 
 **verified_by_code:** `false` — No numeric checker path; answer remains explicitly ambiguous.
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q277"></a>
 ### 2024 T3 Quiz 1 NA, Q277
@@ -484,7 +500,9 @@ Assume the model has two layers (N = 2). Calculate the total number of parameter
 
 **verified_by_code:** `false` — Override numeric derivation not code-verified: complete numeric inputs are absent from the editable extraction; manual scan adjudication retained.
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q278"></a>
 ### 2024 T3 Quiz 1 NA, Q278
@@ -507,7 +525,9 @@ How many parameters does the output layer have?
 
 **verified_by_code:** `false` — Override numeric derivation not code-verified: complete numeric inputs are absent from the editable extraction; manual scan adjudication retained.
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q279"></a>
 ### 2024 T3 Quiz 1 NA, Q279
@@ -530,7 +550,9 @@ How many parameters does the embedding layer have?
 
 **verified_by_code:** `false` — Override numeric derivation not code-verified: complete numeric inputs are absent from the editable extraction; manual scan adjudication retained.
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q280"></a>
 ### 2024 T3 Quiz 1 NA, Q280
@@ -551,7 +573,9 @@ At time step t = 1, the prediction probability for the words “Naan”, “tran
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 #### Shared context
 
@@ -602,7 +626,9 @@ Say matrix F is computed by applying batch normalization on X, what will be sum 
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 #### Shared context
 
@@ -653,7 +679,9 @@ Say matrix F is computed by applying layer normalization on X, what will be sum 
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 #### Shared context
 
@@ -706,7 +734,9 @@ Say $\sigma_1, \sigma_2$ and $\sigma_3$ were the standard deviations used to com
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 #### Shared context
 
@@ -759,7 +789,9 @@ Say $\sigma_1, \sigma_2$ and $\sigma_3$ were the standard deviations used to com
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q291"></a>
 ### 2024 T3 Quiz 1 NA, Q291
@@ -806,7 +838,9 @@ What will be shape of the mask M?
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2024T3_Q1_NA--q293"></a>
 ### 2024 T3 Quiz 1 NA, Q293
@@ -828,51 +862,6 @@ What is $h[0] + h[1]$ i.e. sum of first two elements of $h$?
 
 
 
-## Answer key
-
-| Source question | Source identity | Correct answer | PDF pages |
-| :--- | :--- | :--- | :--- |
-| 275 | 640653993604 | optional. | 3 |
-| 276 | 640653993616 | Having multiple heads helps in capturing different relationships between input tokens. | 3 |
-| 277 | 640653993600 | 230656 | 4, 5 |
-| 278 | 640653993601 | 48000 | 5 |
-| 279 | 640653993602 | 32000 | 5 |
-| 280 | 640653993603 | -1 | 5, 6 |
-| 281 | 640653993618 | 0 to 0.01 | 6 |
-| 282 | 640653993619 | 0 to 0.01 | 6, 7 |
-| 283 | 640653993620 | 8.95 to 9.05 | 7 |
-| 284 | 640653993621 | 12.45 to 12.55 | 7, 8 |
-| 285 | 640653993612 | 0.41 | 9 |
-| 286 | 640653993613 | 1.6 | 9 |
-| 287 | 640653993614 | -1 | 9, 10 |
-| 288 | 640653993615 | -1 | 10 |
-| 289 | 640653993608 | 64 × 128 | 11 |
-| 290 | 640653993609 | 128 × 32 | 11 |
-| 291 | 640653993610 | 64 × 64 | 12 |
-| 292 | 640653993605 | 0 | 12, 13 |
-| 293 | 640653993606 | 0.75 to 0.85 | 13 |
-
-## Extraction notes
-
-**Status:** verified-source-limitation
-**Count reconciliation:** The portal header declares 10 questions and 40 marks for Section 14 (LLM). The 40 marks reconcile exactly across the 19 academic questions: Q275 (2) + Q276 (2) + Comprehension 277-280 subquestions Q277 (2) + Q278 (2) + Q279 (2) + Q280 (2) + Comprehension 281-284 subquestions Q281 (2) + Q282 (2) + Q283 (2) + Q284 (2) + Comprehension 285-288 subquestions Q285 (1) + Q286 (2) + Q287 (2) + Q288 (2) + Comprehension 289-291 subquestions Q289 (2) + Q290 (2) + Q291 (2) + Q292 (4) + Q293 (3) = 40 marks. The source PDF contains 7 portal sub-sections (Sub-sections 1 to 7), 1 administrative subject confirmation entry (Q273, 0 marks), 1 shared-context calculation note entry (ctx-274, 0 marks), 4 comprehension passages (ctx-277-280, ctx-281-284, ctx-285-288, ctx-289-291), and 19 academic questions (Q275-Q293). The declared count of 10 questions in the portal header corresponds to the portal container groupings / sub-sections rather than the 19 individual academic items; this portal-count relationship is preserved as an observed factual reconciliation with source limitation.
-
-- The LLM exam paper is delivered via an online computer-based portal. Section 14 (LLM) begins at physical page 1 (y=672.4) and ends on physical page 13 (y=603.3) immediately preceding Section 15 (DLP).
-- Official answers for all MCQ items are uniquely identified by green option markers (color 32768, xref 19) in the source PDF.
-- Official answers for all Short Answer items are specified by explicit Possible Answers fields in the source PDF.
-- Passages for comprehension questions (277-280, 281-284, 285-288, 289-291) and the General Note are modeled as shared-context entries with appropriate cross-references.
-- All visual raster mathematical expressions, formulas, matrices, and comprehension passages have been extracted as high-fidelity PNG assets and transcribed into LaTeX.
-- Section 14 (LLM) portal header declares Number of Questions: 10 and Number of Questions to be attempted: 10 (with Section Marks: 40). However, the section contains 7 portal sub-sections and 19 academic questions totaling exactly 40 marks. The declared count of 10 differs from the observed 19 academic questions and 7 sub-sections. The source does not establish an explanation for this discrepancy; no portal aggregation interpretation is inferred.
-
-**Excluded source entries:**
-
-- {"classification": "preceding-subject-questions", "page": 1, "bbox": [22.87, 0.0, 560.0, 660.0], "reason": "Out-of-scope finance / project evaluation questions (Q271, Q272 and unnumbered fragment) belonging to preceding section prior to LLM Section 14 start", "identity": "271-272"}
-- {"classification": "subject-confirmation", "page": 2, "bbox": [22.87, 303.6, 569.03, 560.0], "reason": "Administrative subject confirmation asking candidate to confirm subject and cross check hall ticket", "identity": "273"}
-- {"classification": "administrative-acknowledgment-options", "page": 2, "bbox": [23.62, 775.12, 560.0, 812.26], "reason": "Administrative acknowledgment options (Instructions has been mentioned above / This Instructions is just for a reference & not for an evaluation) excluded semantically while preserving calculation note as shared context", "identity": "274"}
-- {"classification": "following-subject-heading", "page": 13, "bbox": [20.62, 603.3, 405.42, 821.0], "reason": "Out-of-scope heading for subsequent Section 15 DLP (Section Id 64065369324)", "identity": "Section 15"}
-
-
-
 #### Worked answer
 
 **Final answer:** Approximately 0.79315.
@@ -883,7 +872,9 @@ What is $h[0] + h[1]$ i.e. sum of first two elements of $h$?
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q104"></a>
 ### 2025 T1 Quiz 1 NA, Q104
@@ -917,7 +908,9 @@ Let $H_e \in \mathbb{R}^{T_1 \times d_{model}}$ be the representation from the t
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q105"></a>
 ### 2025 T1 Quiz 1 NA, Q105
@@ -954,7 +947,9 @@ Assertion.
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q111"></a>
 ### 2025 T1 Quiz 1 NA, Q111
@@ -978,7 +973,9 @@ many parameters are there in the positional embedding layer of the source langua
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q114"></a>
 ### 2025 T1 Quiz 1 NA, Q114
@@ -1000,7 +997,9 @@ in first / topmost row of F?
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q115"></a>
 ### 2025 T1 Quiz 1 NA, Q115
@@ -1022,7 +1021,9 @@ in first / leftmost column of F?
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q116"></a>
 ### 2025 T1 Quiz 1 NA, Q116
@@ -1044,7 +1045,9 @@ Say $\sigma_i$'s were the standard deviations used to compute batch normalizatio
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T1_Q1_NA--q117"></a>
 ### 2025 T1 Quiz 1 NA, Q117
@@ -1066,7 +1069,9 @@ Say $\sigma_i$'s were the standard deviations used to compute layer normalizatio
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T2_Q1_NA--q139"></a>
 ### 2025 T2 Quiz 1 NA, Q139
@@ -1095,7 +1100,9 @@ Why are residual connections important in transformer architectures?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T2_Q1_NA--q144"></a>
 ### 2025 T2 Quiz 1 NA, Q144
@@ -1122,7 +1129,9 @@ What is the value of $h[0] - h[1]$ i.e. substract second element from the first 
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T2_Q1_NA--q150"></a>
 ### 2025 T2 Quiz 1 NA, Q150
@@ -1143,7 +1152,9 @@ For the given input matrix X and multihead attention output MHA(X), apply a resi
 
 **verified_by_code:** `false` — Override numeric derivation not code-verified: complete numeric inputs are absent from the editable extraction; manual scan adjudication retained.
 
+
 ---
+
 
 <a id="da5004_2025T2_Q1_NA--q151"></a>
 ### 2025 T2 Quiz 1 NA, Q151
@@ -1165,7 +1176,9 @@ To apply the layer normalization on the matrix R. How many learning parameters (
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T2_Q1_NA--q152"></a>
 ### 2025 T2 Quiz 1 NA, Q152
@@ -1187,7 +1200,9 @@ Initialize $\gamma = 2, \beta = 1$ and use $\epsilon = 0$ and apply the layer no
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q174"></a>
 ### 2025 T3 Quiz 1 NA, Q174
@@ -1223,7 +1238,9 @@ Which of the following is true regarding sinusoidal encoding?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q175"></a>
 ### 2025 T3 Quiz 1 NA, Q175
@@ -1274,7 +1291,9 @@ If teacher forcing is used, what will be the decoder input at time step 3?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q176"></a>
 ### 2025 T3 Quiz 1 NA, Q176
@@ -1341,7 +1360,9 @@ For token x3, the pre-softmax row is [1, 2, 0, 2]. After masking, what does it b
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q177"></a>
 ### 2025 T3 Quiz 1 NA, Q177
@@ -1382,7 +1403,9 @@ In the context of language model training, teacher forcing is a technique where:
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q179"></a>
 ### 2025 T3 Quiz 1 NA, Q179
@@ -1443,7 +1466,9 @@ If Batch Normalization is applied across the batch for each feature (assume $\ga
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q184"></a>
 ### 2025 T3 Quiz 1 NA, Q184
@@ -1489,7 +1514,9 @@ Which of the following statements about the Transformer architecture are true?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q1_NA--q190"></a>
 ### 2025 T3 Quiz 1 NA, Q190
@@ -1512,7 +1539,9 @@ For one sequence, how many non-zero attention scores remain in the masked attent
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2026T1_Q1_NA--q5"></a>
 ### 2026 T1 Quiz 1 NA, Q5
@@ -1541,7 +1570,9 @@ In a standard Transformer encoder-decoder architecture, is masking typically app
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T1_Q1_NA--q11"></a>
 ### 2026 T1 Quiz 1 NA, Q11
@@ -1570,7 +1601,9 @@ In the context of the Transformer architecture, which of the following statement
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T1_Q1_NA--q12"></a>
 ### 2026 T1 Quiz 1 NA, Q12
@@ -1597,7 +1630,9 @@ Consider a Transformer model with a hidden state dimension $d_{model} = 128$. Yo
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2026T2_Q1_NA--q7"></a>
 ### 2026 T2 Quiz 1 NA, Q7
@@ -1619,7 +1654,9 @@ Consider a masked multi-head attention layer in a transformer decoder. The sourc
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2026T2_Q1_NA--q8"></a>
 ### 2026 T2 Quiz 1 NA, Q8
@@ -1647,7 +1684,9 @@ Compute the squared euclidean norm for the vector corresponding to $pos = 3$ and
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2026T2_Q1_NA--q9"></a>
 ### 2026 T2 Quiz 1 NA, Q9
@@ -1683,7 +1722,9 @@ can destabilize training
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 ## Quiz 2 questions
 
@@ -1714,7 +1755,9 @@ After the Causal LM mask and the subsequent softmax function are applied, what w
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2025T3_Q2_NA--q127"></a>
 ### 2025 T3 Quiz 2 NA, Q127
@@ -1743,7 +1786,9 @@ For a layer with 512 features, how many learnable parameters do BatchNorm and La
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2025T3_Q2_NA--q128"></a>
 ### 2025 T3 Quiz 2 NA, Q128
@@ -1768,7 +1813,9 @@ In a standard Encoder-Decoder Transformer, where do the Query $Q$, Key $K$, and 
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T1_Q2_NA--q12"></a>
 ### 2026 T1 Quiz 2 NA, Q12
@@ -1812,7 +1859,9 @@ For Sample 2, after applying Layer Normalization, what is the maximum value in t
 
 **verified_by_code:** `false` — depends on figure, no code path
 
+
 ---
+
 
 <a id="da5004_2026T2_Q2_NA--q2"></a>
 ### 2026 T2 Quiz 2 NA, Q2
@@ -1835,7 +1884,9 @@ Example: If the correct components are Q, G, and S, your answer should be GQS
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T2_Q2_NA--q3"></a>
 ### 2026 T2 Quiz 2 NA, Q3
@@ -1866,7 +1917,9 @@ Identify the function of component "L" in the given Transformer architecture.
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T2_Q2_NA--q4"></a>
 ### 2026 T2 Quiz 2 NA, Q4
@@ -1899,7 +1952,9 @@ Based on the architecture shown in the given image, identify all components that
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T2_Q2_NA--q5"></a>
 ### 2026 T2 Quiz 2 NA, Q5
@@ -1936,7 +1991,9 @@ same for both the approaches
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 ## End Term questions
 
@@ -1960,7 +2017,9 @@ Suppose we pass this $QK^T$ through the softmax function to compute the final at
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2024T1_ET_FN--q212"></a>
 ### 2024 T1 End Term FN, Q212
@@ -1976,44 +2035,6 @@ Suppose we pass this $QK^T$ through the softmax function to compute the final at
 
 
 
-## Answer key
-
-| Source question | Source identity | Correct answer | PDF pages |
-| :--- | :--- | :--- | :--- |
-| 198 | 640653820866 | B. Bidirectional Encoder Representation from Transformer | 3 |
-| 199 | 640653820882 | A. TRUE | 3 |
-| 200 | 640653820881 | D. $O(T^2)$ | 3, 4 |
-| 201 | 640653820877 | somewhere something incredible is waiting be | 4, 5 |
-| 202 | 640653820875 | A. 256, B. 16 | 6 |
-| 203 | 640653820876 | A. Greedy decoding strategy, B. Beam search with beam size K > 2 | 6, 7 |
-| 204 | 640653820879 | 6 | 7, 8 |
-| 205 | 640653820880 | 6 | 8 |
-| 206 | 640653820868 | 2566 | 9, 10 |
-| 207 | 640653820869 | 0 | 10 |
-| 208 | 640653820864 | 1.75 to 1.95 | 11 |
-| 209 | 640653820865 | 0.53 | 12 |
-| 210 | 640653820871 | 8 | 13 |
-| 211 | 640653820872 | A. (8,8), B. (64,64), C. (32,32), D. (16,16) | 13, 14 |
-| 212 | 640653820873 | 3 | 14, 15 |
-
-## Extraction notes
-
-**Status:** verified-source-limitation
-**Count reconciliation:** The portal declared 11 questions and 50 marks for Section 9 (LLM). The 50 marks reconcile exactly across the 15 academic questions: Q198 (2) + Q199 (2) + Q200 (4) + Q201 (4) + Q202 (3) + Q203 (3) + Q204 (3) + Q205 (3) + Q206 (4) + Q207 (3) + Q208 (4) + Q209 (4) + Q210 (3) + Q211 (4) + Q212 (4) = 50 marks. The source PDF contains 8 portal sub-sections for Section 9, 1 administrative confirmation entry (Q196, 0 marks), 1 shared-context calculation note entry (Q197, 0 marks), 5 comprehension passages (shared context), and 15 academic questions (Q198-Q212). The declared count of 11 questions in the portal header does not match the observed count of 15 academic questions or 8 sub-sections; this portal-count mismatch is an unexplained source discrepancy and is preserved as a verified source limitation.
-
-- Section 9 LLM is in-scope from page 1 (y=115.0) to page 15 (y=134.7). Preceding content on page 1 belongs to Section 8, and succeeding content on page 15 belongs to Section 10 (Stat computing).
-- All math formulas in image-only comprehension contexts and questions (ctx-197, q200, q201, ctx-204-205, ctx-206-207, ctx-208-209, ctx-210-212, q211, q212) have been verified against 288 DPI source crops.
-- Portal header declared count of 11 questions does not match observed count of 15 academic questions or 8 sub-sections, though 50 section marks reconcile exactly.
-- Question 197 General Note raster contains administrative acknowledgment options which were excluded semantically, leaving no independent evaluation answer.
-
-**Excluded source entries:**
-
-- {"classification": "subject-confirmation", "page": 1, "bbox": [22.87, 750.0, 580.0, 840.0], "reason": "Administrative subject confirmation asking candidate to confirm subject and cross check hall ticket", "identity": "196"}
-- {"classification": "administrative-acknowledgment-options", "page": 2, "bbox": [22.87, 579.6, 510.76, 670.0], "reason": "Administrative acknowledgment options (Instruction has been mentioned above / This Instruction is just for a reference & not for an evaluation) excluded semantically while preserving calculation note as shared context", "identity": "197"}
-
-![Question stem image for 2024 T1 End Term FN, Q212 in 2024T1_ET_FN](../sources/exam-papers/assets/da5004_2024T1_ET_FN/q212-q212-stem-01-p014.png)
-
-
 #### Worked answer
 
 **Final answer:** 3
@@ -2024,7 +2045,9 @@ Suppose we pass this $QK^T$ through the softmax function to compute the final at
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2024T3_ET_AN--q191"></a>
 ### 2024 T3 End Term AN, Q191
@@ -2055,7 +2078,9 @@ identical.
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2024T3_ET_FN--q190"></a>
 ### 2024 T3 End Term FN, Q190
@@ -2096,7 +2121,9 @@ Choose the correct statements regarding an encoder-decoder transformer model:
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T2_ET_AN--q193"></a>
 ### 2025 T2 End Term AN, Q193
@@ -2155,54 +2182,9 @@ attention logits?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
----
-
-<a id="da5004_2025T2_ET_FN--q142"></a>
-### 2025 T2 End Term FN, Q142
-
-**Paper:** `2025T2_ET_FN` · **Type:** MSQ · **Marks:** 3 · **Topic(s):** w2-residual-layernorm, w2-training-tricks
-
-Which of the following are valid design choices when building a transformer-based language
-model?
-
-
-**A.** Number of transformer layers
-
-
-*Label added for presentation.*
-
-**B.** Learning rate schedule
-
-
-*Label added for presentation.*
-
-**C.** Font style of the source code
-
-
-*Label added for presentation.*
-
-**D.** Vocabulary size
-
-
-*Label added for presentation.*
-
-**E.** Type of normalization (e.g., LayerNorm)
-
-
-*Label added for presentation.*
-
-
-#### Worked answer
-
-**Final answer:** A, B, D and E.
-
-**Steps:** Depth, learning-rate schedule, vocabulary size and normalization are model or training design choices. C, source-code font, does not change the model or learning rule.
-
-**Status:** derived
-
-**verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
 ---
+
 
 <a id="da5004_2025T3_ET_AN--q3"></a>
 ### 2025 T3 End Term AN, Q3
@@ -2237,7 +2219,9 @@ Which option correctly states the number of trainable parameters added by each n
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 <a id="da5004_2025T3_ET_AN--q25"></a>
 ### 2025 T3 End Term AN, Q25
@@ -2269,7 +2253,9 @@ architecture.
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_ET_AN--q26"></a>
 ### 2025 T3 End Term AN, Q26
@@ -2299,7 +2285,9 @@ Modeling constraint?
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2025T3_ET_FN--q2"></a>
 ### 2025 T3 End Term FN, Q2
@@ -2330,7 +2318,9 @@ What happens when you use Batch Normalization with a batch size of 1?
 
 **verified_by_code:** `false` — No numeric checker path; answer remains explicitly ambiguous.
 
+
 ---
+
 
 <a id="da5004_2026T1_ET_AN--q2"></a>
 ### 2026 T1 End Term AN, Q2
@@ -2359,7 +2349,9 @@ In the standard Transformer Decoder, the Multi-Head Attention layer is "Masked".
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T1_ET_AN--q14"></a>
 ### 2026 T1 End Term AN, Q14
@@ -2388,7 +2380,9 @@ Why do standard LLM architectures include explicit Positional Encodings (like Ro
 
 **verified_by_code:** `false` — Non-numeric response; no numeric checker path applies.
 
+
 ---
+
 
 <a id="da5004_2026T2_ET_AN--q3"></a>
 ### 2026 T2 End Term AN, Q3
@@ -2419,7 +2413,9 @@ Which of the following statements regarding one-hot positional encoding and sinu
 
 **verified_by_code:** `false` — No numeric checker path; answer remains explicitly ambiguous.
 
+
 ---
+
 
 <a id="da5004_2026T2_ET_AN--q6"></a>
 ### 2026 T2 End Term AN, Q6
@@ -2459,7 +2455,9 @@ Shift parameter $\beta = 1$:
 
 **verified_by_code:** `true` — solve_numeric.py recomputed adjudicated inputs/conventions; all recorded values and adjudication checks MATCH.
 
+
 ---
+
 
 ## Source and reproducibility
 

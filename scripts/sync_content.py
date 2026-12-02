@@ -41,15 +41,18 @@ CONTENT = ROOT / "content"
 DATA = ROOT / "data"
 LABS = ROOT / "labs"
 DEFAULT_SRC = Path(__import__("os").environ.get("LLM_SOURCE", "../Notes/LLM"))
-WEEKS = (1, 2, 3, 4)
-EXPECTED = {1: 73, 2: 65, 3: 36, 4: 67}
+WEEKS = (1, 2, 3, 4, 5, 7, 8)
+# The reviewed extension moves the model-design survey question Q142 from W2
+# to W8. Publish it once, in the corrected week; keep the source vault intact.
+EXPECTED = {1: 73, 2: 64, 3: 36, 4: 67, 5: 70, 7: 49, 8: 37}
+RECLASSIFIED_ID = "da5004_2025T2_ET_FN--q142"
 WEEK_KINDS = ("notes", "exam-focused-notes", "exam-questions")
 PLAIN_ONLY = {"decisions", "ebook-discrepancies"}  # internal logs / third-party material: keep the text only
 
 warnings: list[str] = []
 stats: dict[str, int] = {}
 
-CODE_SPLIT = re.compile(r"(^```.*?^```[ \t]*$|^~~~.*?^~~~[ \t]*$|`[^`\n]+`)", re.S | re.M)
+CODE_SPLIT = re.compile(r"(^````.*?^````[ \t]*$|^```(?!`).*?^```[ \t]*$|^~~~.*?^~~~[ \t]*$|`[^`\n]+`)", re.S | re.M)
 WIKI = re.compile(r"\[\[(.+?)\]\]")
 MDLINK = re.compile(r"(!?)\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\((<[^>]+>|[^)\s]+)((?:\s+\"[^\"]*\")?)\)")
 ANCHOR_HEAD = re.compile(r'<a id="([^"]+)"></a>\s*\n###\s+(.+)')
@@ -93,10 +96,16 @@ def plan(src: Path) -> dict[str, Path]:
             files[f"week-{n}/week-{n}-{kind}.md"] = f
         for f in sorted((wd / "assets").glob("*.png")):
             files[f"week-{n}/assets/{f.name}"] = f
+        guide = wd / f"week-{n}-eli12.md"
+        if guide.exists():
+            files[f"eli12/week-{n}-eli12.md"] = guide
+        for f in sorted((wd / "codeblocks").glob("*")):
+            if f.suffix in (".py", ".txt") and not any(x in f.name for x in ("make_solutions", "build_worked_answers")):
+                files[f"week-{n}/codeblocks/{f.name}"] = f
     for f in sorted((src / "notes" / "concepts").glob("*.md")):
         if f.name not in ("MANIFEST.md", "NOTES.md"):
             files[f"notes/concepts/{f.name}"] = f
-    for name in ("Knowledge-Map.md", "exam-question-index.md", "exam-study-guide.md"):
+    for name in ("Knowledge-Map.md", "exam-question-index.md", "exam-study-guide.md", "weeks-5-8-pyq-index.md", "weeks-5-8-needs-review.md"):
         files[name] = src / name
     eli = src / "eli12"
     if eli.is_dir():
@@ -104,6 +113,7 @@ def plan(src: Path) -> dict[str, Path]:
             if f.is_file() and not f.name.startswith("."):
                 files[f"eli12/{f.relative_to(eli).as_posix()}"] = f
     ep = src / "sources" / "exam-papers"
+    files["sources/exam-papers/weeks-5-8-review.json"] = ep / "weeks-5-8-review.json"
     for f in sorted(ep.glob("da5004_*.md")):
         files[f"sources/exam-papers/{f.name}"] = f
     for f in sorted((ep / "assets").rglob("*")):
@@ -168,6 +178,8 @@ class Linker:
             if dest is None:
                 self.wiki_left += 1
                 return m.group(0)
+            if anchor.strip() in (RECLASSIFIED_ID, "2025 T2 End Term FN, Q142") and dest == "week-2/week-2-exam-questions.md":
+                dest = "week-8/week-8-exam-questions.md"
             frag = ""
             if anchor.strip():
                 a = anchor.strip()
@@ -192,6 +204,8 @@ class Linker:
             if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I) or target.startswith("#"):
                 return m.group(0)
             path, hash_, frag = target.partition("#")
+            if frag == RECLASSIFIED_ID and "week-2-exam-questions" in path:
+                return f"{bang}[{label}]({self.rel(cur, 'week-8/week-8-exam-questions.md')}#{frag}{title})"
             path = unquote(path)
             import posixpath
             if posixpath.normpath(posixpath.join(posixpath.dirname(cur) or ".", path)) in self.titles:
@@ -247,23 +261,20 @@ def split_index(text: str) -> tuple[str, str]:
 
 
 def build_archive_page(src: Path, archive_md: str, index_head_fm: str) -> str:
-    def link_ids(t: str) -> str:
-        def sub(m: re.Match) -> str:
-            qid = m.group(1)
-            paper, _, q = qid.partition("--")
-            return f"[`{qid}`](sources/exam-papers/{paper}.md#{q})"
-        return re.sub(r"`(da5004_[A-Za-z0-9_]+--q\d+)`", sub, t)
-
-    body = link_ids(archive_md)
-    n_ids = len(re.findall(r"da5004_[A-Za-z0-9_]+--q\d+", archive_md))
-    stats["archive_ids"] = n_ids
-    head = ("---\ntitle: \"Archive: questions that belong to later weeks\"\nstatus: complete\ntags: [llm/exam-questions, llm/archive]\n---\n\n"
-            "# Archive: questions that belong to later weeks\n\n"
-            "**Navigation:** [Question index](exam-question-index.md) · [Exam study guide](exam-study-guide.md) · [Knowledge map](Knowledge-Map.md)\n\n"
-            f"The DA5004 papers also test material from later weeks of the course (tokenisation, encoder-decoder pre-training, prompting and more). "
-            f"Those {n_ids} question records are outside the Weeks 1 to 4 notes, so they have no worked answer here. "
-            "Each id below links to the question as extracted from its paper, with the scanned stem.\n\n")
-    return head + body.replace("## Archived questions grouped by likely later week and reason", "## Archived questions by likely later week and reason", 1)
+    ep = src / "sources/exam-papers"
+    old = {r["id"]: r for r in json.loads((ep / "routing.json").read_text())["records"]}
+    review = {r["id"]: r for r in json.loads((ep / "weeks-5-8-review.json").read_text())["records"]}
+    remaining = [r for qid, r in old.items() if r["week"] == "archive" and review[qid]["status"] != "included"]
+    stats["archive_ids"] = len(remaining)
+    lines = ["---", 'title: "Archive: questions outside the published weeks"', "status: complete", "---", "", "# Questions outside the published weeks", "",
+             "**Navigation:** [[weeks-5-8-pyq-index]] · [[exam-question-index]] · [[weeks-5-8-needs-review]]", "",
+             f"{len(remaining)} of the 488 academic paper occurrences remain outside the 396 published bank entries. Week 6 has no taught content. The truncated question stays unclassified; detailed later-week material is retained here for future study.", "",
+             "| Paper question | Likely week | Reason |", "| :--- | :--- | :--- |"]
+    for r in remaining:
+        paper, _, question = r["id"].partition("--")
+        reason = review[r["id"]]["reason"] if review[r["id"]]["status"] == "needs_review" else r.get("archive_reason", "Outside published scope")
+        lines.append(f'| [`{r["id"]}`](sources/exam-papers/{paper}.md#{question}) | {r.get("likely_later_week") or "unclassified"} | {reason.replace("|", " / ")} |')
+    return "\n".join(lines) + "\n"
 
 
 def build_checked_page(src: Path, n_dup_groups: int, n_dup_members: int) -> str:
@@ -296,11 +307,15 @@ def build_checked_page(src: Path, n_dup_groups: int, n_dup_members: int) -> str:
     out += ["## Duplicate detection on the website", "",
             f"The **Remove duplicates** filter on the question banks hides repeats client-side only. A repeat is an *exact* duplicate: the same "
             f"normalised stem text, options, shared context and scan-image bytes. {n_dup_groups} such groups ({n_dup_members} occurrences) were found among "
-            "the 241 routed occurrences (`scripts/dup_overrides.json`, rebuilt by `scripts/sync_content.py`). Nothing is deleted from the banks; "
+            "the 396 routed occurrences (`scripts/dup_overrides.json`, rebuilt by `scripts/sync_content.py`). Nothing is deleted from the banks; "
             "the unfiltered view always lists every paper occurrence.", "",
             "## What is not published", "",
             "The course ebook (a third-party document) and its page images are not part of this site; notes cite ebook page numbers as text only. "
             "Course lecture material is not republished either.", ""]
+    extension = sd / "weeks-5-8-verification.txt"
+    if extension.exists():
+        out += ["## Weeks 5–8 verification", "", "The source extension accounts for 488 academic occurrences across 26 papers: 156 belong to weeks 5, 7 and 8. One model-design question was previously in Week 2; the website moves it to Week 8 and publishes each occurrence once. Week 6 has no teaching.", "",
+                "[[weeks-5-8-pyq-index|Open the extension revision hub]] · [[weeks-5-8-needs-review|Read answer qualifications]]", "", "```text", extension.read_text().strip(), "```", ""]
     return "\n".join(out)
 
 
@@ -345,6 +360,11 @@ def build_data(src: Path, files: dict[str, Path], texts: dict[str, str]) -> tupl
     ep = src / "sources" / "exam-papers"
     topics = json.loads((src / "sources" / "topics.json").read_text(encoding="utf-8"))["weeks"]
     routing = json.loads((ep / "routing.json").read_text(encoding="utf-8"))["records"]
+    by_id = {r["id"]: r for r in routing}
+    for r in json.loads((ep / "weeks-5-8-review.json").read_text())["records"]:
+        if r["status"] == "included":
+            by_id[r["id"]].update(week=r["week"], topic_ids=r["topic_ids"])
+    routing = list(by_id.values())
     inv = {q["id"]: q for q in json.loads((ep / "question-inventory.json").read_text(encoding="utf-8"))["questions"]}
     corr: dict[str, list] = {}
     cpath = ep / "question-corrections.json"
@@ -358,7 +378,7 @@ def build_data(src: Path, files: dict[str, Path], texts: dict[str, str]) -> tupl
         wk = topics[str(w)]
         tdata["weeks"][str(w)] = {"title": wk["title"], "topics": [{"id": t["id"], "name": t["name"]} for t in wk["topics"]]}
         n_topics += len(wk["topics"])
-    assert n_topics == 31, f"expected 31 topics, got {n_topics}"
+    assert n_topics == 47, f"expected 47 topics, got {n_topics}"
 
     routed = [r for r in routing if r.get("week") in WEEKS]
     counts = {w: sum(1 for r in routed if r["week"] == w) for w in WEEKS}
@@ -373,7 +393,7 @@ def build_data(src: Path, files: dict[str, Path], texts: dict[str, str]) -> tupl
         seg_by_id.update(bank_segments(texts[d], files[d].parent))
     missing = [r["id"] for r in routed if r["id"] not in seg_by_id]
     assert not missing, f"routed ids without a bank section: {missing[:5]}"
-    assert len(seg_by_id) == 241, len(seg_by_id)
+    assert len(seg_by_id) == sum(EXPECTED.values()), len(seg_by_id)
 
     groups: dict[str, list[str]] = {}
     for r in routed:
@@ -417,7 +437,7 @@ def sync_labs(src: Path):
         cb = LABS / f"week {n}" / "codeblocks"
         cb.mkdir(parents=True)
         for f in sorted((src / f"week {n}" / "codeblocks").iterdir()):
-            if f.suffix in (".py", ".txt"):
+            if f.suffix in (".py", ".txt") and not any(x in f.name for x in ("make_solutions", "build_worked_answers")):
                 shutil.copy2(f, cb / f.name)
     for name in ("pyproject.toml", "uv.lock", ".python-version"):
         if (src / name).exists():
@@ -438,10 +458,25 @@ def main() -> int:
         sys.exit(f"not an LLM vault: {src}")
     files = plan(src)
     texts = {d: p.read_text(encoding="utf-8") for d, p in files.items() if d.endswith(".md")}
+    # Historical banks inherited a final question's paper-wide extraction
+    # appendix. It is source evidence, not part of that question; leaving it
+    # here also separates the worked answer from the question filter wrapper.
+    for week in WEEKS:
+        dest = f"week-{week}/week-{week}-exam-questions.md"
+        texts[dest] = re.sub(r'(?ms)^## (?:Answer key|Extraction notes)\s*\n.*?(?=^#### Worked answer|\Z)', '', texts[dest])
+    # Relocate the reviewed survey item without rewriting the historical vault.
+    bank = "week-2/week-2-exam-questions.md"
+    bank_fm, bank_body = split_fm(texts[bank])
+    segments = re.split(r"(?m)^---[ \t]*$", bank_body)
+    texts[bank] = bank_fm + "\n---\n".join(seg for seg in segments if f'<a id="{RECLASSIFIED_ID}"></a>' not in seg)
+    old_target = "week-2-exam-questions#2025 T2 End Term FN, Q142"
+    for dest in texts:
+        texts[dest] = texts[dest].replace(old_target, "week-8-exam-questions#2025 T2 End Term FN, Q142")
+    texts[bank] = re.sub(r'(?m)^\*\*Coverage:\*\*.*$', '**Coverage:** 64 routed paper occurrences. The model-design survey question 2025 T2 End Term FN Q142 is now classified in Week 8.', texts[bank])
 
     # Split the question index into the index proper and the archive page.
     head, archive_md = split_index(texts["exam-question-index.md"])
-    head += ("## Questions that belong to later weeks\n\nQuestion records outside Weeks 1 to 4 are listed with their routing reason on "
+    head += ("## Remaining archived questions\n\nThe original Weeks 1–4 counts above are a historical snapshot. The model-design question 2025 T2 End Term FN Q142 now belongs to Week 8; use [[weeks-5-8-pyq-index]] and the topic browser for current routing. Uncovered records are listed with their routing reason on "
              "[[archive-later-weeks]]; each id links to the extracted paper.\n")
     texts["exam-question-index.md"] = head.replace(
         "**Navigation:** [[Knowledge-Map\\|Knowledge Map]] · [[exam-study-guide\\|Exam study guide]]",
@@ -468,6 +503,8 @@ def main() -> int:
             fm, body = split_fm(texts[dest])
             body = linker.wikilinks(body, dest)
             body = linker.paths(body, dest, path)
+            if dest.startswith(("week-5/", "week-7/", "week-8/")):
+                body = "\n".join(line.rstrip() for line in body.splitlines()).rstrip() + "\n"
             out.write_text(fm + body, encoding="utf-8")
             n_md += 1
         else:

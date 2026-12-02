@@ -1,0 +1,4 @@
+max_pair_count: 3
+tied_pairs: [('a', 't'), ('t', '</w>')]
+lexical_tie_choice: ('a', 't')
+the_after_merge: ('t', 'h', 'e', '</w>')

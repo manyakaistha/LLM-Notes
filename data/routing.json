@@ -1,9 +1,12 @@
 {
  "counts": {
   "1": 73,
-  "2": 65,
+  "2": 64,
   "3": 36,
-  "4": 67
+  "4": 67,
+  "5": 70,
+  "7": 49,
+  "8": 37
  },
  "records": [
   {
@@ -11,6 +14,24 @@
    "week": 3,
    "topic_ids": [
     "w3-gpt1-architecture"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q146",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_AN"
+  },
+  {
+   "id": "da5004_2024T1_ET_AN--q147",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
    ],
    "year": 2024,
    "paper": "2024T1_ET_AN"
@@ -143,6 +164,24 @@
     "w4-beam-search",
     "w4-topk-temperature",
     "w4-topp-nucleus"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q204",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T1_ET_FN"
+  },
+  {
+   "id": "da5004_2024T1_ET_FN--q205",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
    ],
    "year": 2024,
    "paper": "2024T1_ET_FN"
@@ -332,10 +371,127 @@
    "paper": "2024T1_Q1_NA"
   },
   {
+   "id": "da5004_2024T1_Q2_NA--q134",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
    "id": "da5004_2024T1_Q2_NA--q135",
    "week": 3,
    "topic_ids": [
     "w3-gpt1-parameter-count"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q136",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q137",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q138",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q139",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q140",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q141",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q142",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q143",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q144",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q145",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q146",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2024,
+   "paper": "2024T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T1_Q2_NA--q147",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
    ],
    "year": 2024,
    "paper": "2024T1_Q2_NA"
@@ -370,10 +526,100 @@
    "paper": "2024T3_ET_AN"
   },
   {
+   "id": "da5004_2024T3_ET_AN--q179",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q180",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q181",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q183",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
    "id": "da5004_2024T3_ET_AN--q184",
    "week": 1,
    "topic_ids": [
     "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q185",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q186",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q187",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q188",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q189",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q190",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
    ],
    "year": 2024,
    "paper": "2024T3_ET_AN"
@@ -384,6 +630,15 @@
    "topic_ids": [
     "w2-full-transformer",
     "w2-masked-self-attention"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_AN"
+  },
+  {
+   "id": "da5004_2024T3_ET_AN--q192",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
    ],
    "year": 2024,
    "paper": "2024T3_ET_AN"
@@ -417,11 +672,47 @@
    "paper": "2024T3_ET_FN"
   },
   {
+   "id": "da5004_2024T3_ET_FN--q191",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q192",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q193",
+   "week": 8,
+   "topic_ids": [
+    "w8-landscape-design"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
    "id": "da5004_2024T3_ET_FN--q194",
    "week": 3,
    "topic_ids": [
     "w3-finetuning",
     "w3-pretraining-objective"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q195",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
    ],
    "year": 2024,
    "paper": "2024T3_ET_FN"
@@ -436,10 +727,82 @@
    "paper": "2024T3_ET_FN"
   },
   {
+   "id": "da5004_2024T3_ET_FN--q197",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q198",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
    "id": "da5004_2024T3_ET_FN--q199",
    "week": 1,
    "topic_ids": [
     "w1-self-attention-qkv"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q200",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q202",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q203",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q204",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q205",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2024,
+   "paper": "2024T3_ET_FN"
+  },
+  {
+   "id": "da5004_2024T3_ET_FN--q206",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
    ],
    "year": 2024,
    "paper": "2024T3_ET_FN"
@@ -617,6 +980,150 @@
    "paper": "2024T3_Q1_NA"
   },
   {
+   "id": "da5004_2024T3_Q2_NA--q140",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q141",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q142",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q143",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q144",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q145",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q146",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q147",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q148",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q149",
+   "week": 8,
+   "topic_ids": [
+    "w8-data-mixtures"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q150",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q151",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q152",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q153",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q154",
+   "week": 8,
+   "topic_ids": [
+    "w8-landscape-design"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2024T3_Q2_NA--q155",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2024,
+   "paper": "2024T3_Q2_NA"
+  },
+  {
    "id": "da5004_2025T1_Q1_NA--q104",
    "week": 2,
    "topic_ids": [
@@ -785,10 +1292,190 @@
    "paper": "2025T1_Q1_NA"
   },
   {
+   "id": "da5004_2025T1_Q2_NA--q119",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q120",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q121",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q122",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q123",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q124",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q125",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q126",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q127",
+   "week": 8,
+   "topic_ids": [
+    "w8-landscape-design"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q128",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q129",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q130",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q131",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q132",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q133",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q134",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q135",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T1_Q2_NA--q136",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q192",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
    "id": "da5004_2025T2_ET_AN--q193",
    "week": 2,
    "topic_ids": [
     "w2-masked-self-attention"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_AN"
+  },
+  {
+   "id": "da5004_2025T2_ET_AN--q195",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
    ],
    "year": 2025,
    "paper": "2025T2_ET_AN"
@@ -825,6 +1512,24 @@
    "paper": "2025T2_ET_AN"
   },
   {
+   "id": "da5004_2025T2_ET_FN--q138",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q140",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
    "id": "da5004_2025T2_ET_FN--q141",
    "week": 4,
    "topic_ids": [
@@ -838,10 +1543,9 @@
   },
   {
    "id": "da5004_2025T2_ET_FN--q142",
-   "week": 2,
+   "week": 8,
    "topic_ids": [
-    "w2-residual-layernorm",
-    "w2-training-tricks"
+    "w8-landscape-design"
    ],
    "year": 2025,
    "paper": "2025T2_ET_FN"
@@ -852,6 +1556,15 @@
    "topic_ids": [
     "w4-topk-temperature",
     "w4-topp-nucleus"
+   ],
+   "year": 2025,
+   "paper": "2025T2_ET_FN"
+  },
+  {
+   "id": "da5004_2025T2_ET_FN--q144",
+   "week": 5,
+   "topic_ids": [
+    "w5-pipeline"
    ],
    "year": 2025,
    "paper": "2025T2_ET_FN"
@@ -1081,6 +1794,159 @@
    "paper": "2025T2_Q1_NA"
   },
   {
+   "id": "da5004_2025T2_Q2_NA--q269",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q270",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q271",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q272",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q273",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q274",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q275",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q276",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q277",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q278",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q279",
+   "week": 7,
+   "topic_ids": [
+    "w7-task-mixing"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q280",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q281",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q282",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q283",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q284",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T2_Q2_NA--q285",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T2_Q2_NA"
+  },
+  {
    "id": "da5004_2025T3_ET_AN--q2",
    "week": 4,
    "topic_ids": [
@@ -1094,6 +1960,15 @@
    "week": 2,
    "topic_ids": [
     "w2-residual-layernorm"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q4",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
    ],
    "year": 2025,
    "paper": "2025T3_ET_AN"
@@ -1141,6 +2016,15 @@
    "week": 1,
    "topic_ids": [
     "w1-encoder-parameter-count"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_AN"
+  },
+  {
+   "id": "da5004_2025T3_ET_AN--q21",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
    ],
    "year": 2025,
    "paper": "2025T3_ET_AN"
@@ -1209,10 +2093,28 @@
    "paper": "2025T3_ET_FN"
   },
   {
+   "id": "da5004_2025T3_ET_FN--q5",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
    "id": "da5004_2025T3_ET_FN--q6",
    "week": 4,
    "topic_ids": [
     "w4-bert-finetuning"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q7",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
    ],
    "year": 2025,
    "paper": "2025T3_ET_FN"
@@ -1231,6 +2133,15 @@
    "week": 1,
    "topic_ids": [
     "w1-self-attention-qkv"
+   ],
+   "year": 2025,
+   "paper": "2025T3_ET_FN"
+  },
+  {
+   "id": "da5004_2025T3_ET_FN--q19",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
    ],
    "year": 2025,
    "paper": "2025T3_ET_FN"
@@ -1436,10 +2347,55 @@
    "paper": "2025T3_Q1_NA"
   },
   {
+   "id": "da5004_2025T3_Q2_NA--q107",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q108",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q109",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
    "id": "da5004_2025T3_Q2_NA--q110",
    "week": 1,
    "topic_ids": [
     "w1-encoder-parameter-count"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q111",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q112",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
    ],
    "year": 2025,
    "paper": "2025T3_Q2_NA"
@@ -1454,10 +2410,118 @@
    "paper": "2025T3_Q2_NA"
   },
   {
+   "id": "da5004_2025T3_Q2_NA--q114",
+   "week": 8,
+   "topic_ids": [
+    "w8-data-mixtures"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
    "id": "da5004_2025T3_Q2_NA--q115",
    "week": 4,
    "topic_ids": [
     "w4-beam-search"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q116",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q117",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q118",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q119",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q120",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q121",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q122",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q123",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q124",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q125",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2025,
+   "paper": "2025T3_Q2_NA"
+  },
+  {
+   "id": "da5004_2025T3_Q2_NA--q126",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
    ],
    "year": 2025,
    "paper": "2025T3_Q2_NA"
@@ -1490,10 +2554,37 @@
    "paper": "2026T1_ET_AN"
   },
   {
+   "id": "da5004_2026T1_ET_AN--q3",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q7",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
    "id": "da5004_2026T1_ET_AN--q8",
    "week": 4,
    "topic_ids": [
     "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q9",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
    ],
    "year": 2026,
    "paper": "2026T1_ET_AN"
@@ -1517,10 +2608,28 @@
    "paper": "2026T1_ET_AN"
   },
   {
+   "id": "da5004_2026T1_ET_AN--q13",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
    "id": "da5004_2026T1_ET_AN--q14",
    "week": 2,
    "topic_ids": [
     "w2-positional-encoding"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_AN"
+  },
+  {
+   "id": "da5004_2026T1_ET_AN--q19",
+   "week": 7,
+   "topic_ids": [
+    "w7-task-mixing"
    ],
    "year": 2026,
    "paper": "2026T1_ET_AN"
@@ -1562,10 +2671,28 @@
    "paper": "2026T1_ET_FN"
   },
   {
+   "id": "da5004_2026T1_ET_FN--q7",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
    "id": "da5004_2026T1_ET_FN--q12",
    "week": 4,
    "topic_ids": [
     "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q13",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
    ],
    "year": 2026,
    "paper": "2026T1_ET_FN"
@@ -1593,6 +2720,15 @@
    "week": 4,
    "topic_ids": [
     "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T1_ET_FN"
+  },
+  {
+   "id": "da5004_2026T1_ET_FN--q18",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
    ],
    "year": 2026,
    "paper": "2026T1_ET_FN"
@@ -1796,6 +2932,33 @@
    "paper": "2026T1_Q2_NA"
   },
   {
+   "id": "da5004_2026T1_Q2_NA--q5",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q6",
+   "week": 7,
+   "topic_ids": [
+    "w7-task-mixing"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q7",
+   "week": 8,
+   "topic_ids": [
+    "w8-data-mixtures"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
    "id": "da5004_2026T1_Q2_NA--q8",
    "week": 1,
    "topic_ids": [
@@ -1809,6 +2972,24 @@
    "week": 1,
    "topic_ids": [
     "w1-seq2seq-bottleneck"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q10",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q11",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
    ],
    "year": 2026,
    "paper": "2026T1_Q2_NA"
@@ -1841,6 +3022,24 @@
    "paper": "2026T1_Q2_NA"
   },
   {
+   "id": "da5004_2026T1_Q2_NA--q15",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q16",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
    "id": "da5004_2026T1_Q2_NA--q17",
    "week": 4,
    "topic_ids": [
@@ -1854,6 +3053,42 @@
    "week": 4,
    "topic_ids": [
     "w4-bert-architecture-params"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q19",
+   "week": 5,
+   "topic_ids": [
+    "w5-granularity-vocabulary"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q20",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q21",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2026,
+   "paper": "2026T1_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T1_Q2_NA--q22",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
    ],
    "year": 2026,
    "paper": "2026T1_Q2_NA"
@@ -1904,6 +3139,15 @@
    "paper": "2026T2_ET_AN"
   },
   {
+   "id": "da5004_2026T2_ET_AN--q7",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
    "id": "da5004_2026T2_ET_AN--q9",
    "week": 4,
    "topic_ids": [
@@ -1917,6 +3161,33 @@
    "week": 4,
    "topic_ids": [
     "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q11",
+   "week": 7,
+   "topic_ids": [
+    "w7-gpt2-prompting"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q12",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_AN"
+  },
+  {
+   "id": "da5004_2026T2_ET_AN--q13",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
    ],
    "year": 2026,
    "paper": "2026T2_ET_AN"
@@ -1976,10 +3247,28 @@
    "paper": "2026T2_ET_FN"
   },
   {
+   "id": "da5004_2026T2_ET_FN--q7",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
    "id": "da5004_2026T2_ET_FN--q12",
    "week": 4,
    "topic_ids": [
     "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q13",
+   "week": 7,
+   "topic_ids": [
+    "w7-prefix-lm-architectures"
    ],
    "year": 2026,
    "paper": "2026T2_ET_FN"
@@ -2007,6 +3296,15 @@
    "week": 4,
    "topic_ids": [
     "w4-bert-finetuning"
+   ],
+   "year": 2026,
+   "paper": "2026T2_ET_FN"
+  },
+  {
+   "id": "da5004_2026T2_ET_FN--q18",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
    ],
    "year": 2026,
    "paper": "2026T2_ET_FN"
@@ -2192,6 +3490,24 @@
    "paper": "2026T2_Q2_NA"
   },
   {
+   "id": "da5004_2026T2_Q2_NA--q6",
+   "week": 5,
+   "topic_ids": [
+    "w5-bpe"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q7",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-span-corruption"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
    "id": "da5004_2026T2_Q2_NA--q8",
    "week": 3,
    "topic_ids": [
@@ -2214,6 +3530,87 @@
    "week": 4,
    "topic_ids": [
     "w4-topp-nucleus"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q11",
+   "week": 5,
+   "topic_ids": [
+    "w5-wordpiece"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q12",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q13",
+   "week": 7,
+   "topic_ids": [
+    "w7-bart-denoising"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q14",
+   "week": 8,
+   "topic_ids": [
+    "w8-cleaning-pipelines"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q15",
+   "week": 7,
+   "topic_ids": [
+    "w7-t5-adaptation"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q16",
+   "week": 8,
+   "topic_ids": [
+    "w8-deduplication"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q17",
+   "week": 8,
+   "topic_ids": [
+    "w8-scaling-laws"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q18",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
+   ],
+   "year": 2026,
+   "paper": "2026T2_Q2_NA"
+  },
+  {
+   "id": "da5004_2026T2_Q2_NA--q19",
+   "week": 5,
+   "topic_ids": [
+    "w5-unigram-sentencepiece"
    ],
    "year": 2026,
    "paper": "2026T2_Q2_NA"

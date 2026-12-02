@@ -61,8 +61,32 @@ CHECK 5 routing overrides: PASS (applied=2 errors=0)
 
 ## Duplicate detection on the website
 
-The **Remove duplicates** filter on the question banks hides repeats client-side only. A repeat is an *exact* duplicate: the same normalised stem text, options, shared context and scan-image bytes. 12 such groups (24 occurrences) were found among the 241 routed occurrences (`scripts/dup_overrides.json`, rebuilt by `scripts/sync_content.py`). Nothing is deleted from the banks; the unfiltered view always lists every paper occurrence.
+The **Remove duplicates** filter on the question banks hides repeats client-side only. A repeat is an *exact* duplicate: the same normalised stem text, options, shared context and scan-image bytes. 12 such groups (24 occurrences) were found among the 396 routed occurrences (`scripts/dup_overrides.json`, rebuilt by `scripts/sync_content.py`). Nothing is deleted from the banks; the unfiltered view always lists every paper occurrence.
 
 ## What is not published
 
 The course ebook (a third-party document) and its page images are not part of this site; notes cite ebook page numbers as text only. Course lecture material is not republished either.
+
+## Weeks 5–8 verification
+
+The source extension accounts for 488 academic occurrences across 26 papers: 156 belong to weeks 5, 7 and 8. One model-design question was previously in Week 2; the website moves it to Week 8 and publishes each occurrence once. Week 6 has no teaching.
+
+[Open the extension revision hub](weeks-5-8-pyq-index.md) · [Read answer qualifications](weeks-5-8-needs-review.md)
+
+```text
+Source reconciliation: all 488 academic occurrences matched raw paper/number/portal ID across 26 papers.
+Syllabus routing: all 156 included records have matching-week topic headings; Week 6 absent.
+Built banks {7: 49, 5: 70, 8: 37} from 488 reviewed occurrences; 38 answer qualifications retained.
+Markdown reader path: rendered 12 documents, 156 unique bank anchors, source images and T5 sentinel text preserved.
+Executable labs: 5 complete scripts reproduced their recorded console outputs exactly.
+included_ids: 70
+solution_records: 70
+status_counts: Counter({'derived': 64, 'needs_review': 6})
+team_c_vocab: 1039
+bpe_pair_ug: 12
+bpe_pair_o_ugh_expected: 9
+wordpiece_merge_scores_tied: True
+all_record_ids_and_required_fields_verified: True
+Figures: 5 PNGs byte-identical across two regenerations per week.
+PASS: rebuild, raw reconciliation, routing, rendered content, outputs, deterministic figures, links and note-quality gates.
+```

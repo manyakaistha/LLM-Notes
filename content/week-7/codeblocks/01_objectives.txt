@@ -1,0 +1,7 @@
+T5 input: The <extra_id_0> sat on <extra_id_1> .
+T5 target: <extra_id_0> small cat <extra_id_1> the mat <extra_id_2>
+BART target: The small cat sat on the mat .
+Capped probabilities: 0.0476, 0.4762, 0.4762
+Temperature-2 probabilities: 0.1365, 0.4317, 0.4317
+Baseline token slots: 34359738368
+Fraction of 156B: 22.03%

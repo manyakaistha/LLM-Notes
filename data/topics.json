@@ -143,6 +143,85 @@
      "name": "BERT fine-tuning heads and GPT vs BERT"
     }
    ]
+  },
+  "5": {
+   "title": "Subword tokenization and vocabulary learning",
+   "topics": [
+    {
+     "id": "w5-bpe",
+     "name": "Byte-pair encoding"
+    },
+    {
+     "id": "w5-granularity-vocabulary",
+     "name": "Token granularity and vocabulary trade-offs"
+    },
+    {
+     "id": "w5-pipeline",
+     "name": "Tokenizer/model pipeline"
+    },
+    {
+     "id": "w5-unigram-sentencepiece",
+     "name": "Unigram language models and SentencePiece"
+    },
+    {
+     "id": "w5-wordpiece",
+     "name": "WordPiece association scores"
+    }
+   ]
+  },
+  "7": {
+   "title": "GPT-2, BART, T5 and transfer",
+   "topics": [
+    {
+     "id": "w7-bart-denoising",
+     "name": "BART denoising"
+    },
+    {
+     "id": "w7-gpt2-prompting",
+     "name": "GPT-2 prompting and zero-shot transfer"
+    },
+    {
+     "id": "w7-prefix-lm-architectures",
+     "name": "Prefix LM and architecture visibility"
+    },
+    {
+     "id": "w7-t5-adaptation",
+     "name": "T5 adaptation and controlled experiments"
+    },
+    {
+     "id": "w7-t5-span-corruption",
+     "name": "T5 text-to-text and span corruption"
+    },
+    {
+     "id": "w7-task-mixing",
+     "name": "Capped and temperature task mixing"
+    }
+   ]
+  },
+  "8": {
+   "title": "LLM landscape, scaling laws and data pipelines",
+   "topics": [
+    {
+     "id": "w8-cleaning-pipelines",
+     "name": "Web formats and cleaning pipelines"
+    },
+    {
+     "id": "w8-data-mixtures",
+     "name": "Corpus scale, quality, diversity and mixtures"
+    },
+    {
+     "id": "w8-deduplication",
+     "name": "Deduplication and contamination"
+    },
+    {
+     "id": "w8-landscape-design",
+     "name": "Model landscape and design choices"
+    },
+    {
+     "id": "w8-scaling-laws",
+     "name": "Scaling and compute allocation"
+    }
+   ]
   }
  }
 }

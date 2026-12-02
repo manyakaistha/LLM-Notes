@@ -245,7 +245,7 @@ Hand-check: step 1000 is a quarter of the way up the ramp, so $0.0006987712/4=0.
 > - Claiming warm-up is a universal stability proof. It is a training choice.
 
 **Where the exam asks this**
-- [2025 T2 End Term FN, Q142](../week-2/week-2-exam-questions.md#da5004_2025T2_ET_FN--q142): which are valid design choices of a transformer language model (learning-rate schedule and normalization type are among them). Derived answer A, B, D and E. This is the only routed question for this topic.
+- [2025 T2 End Term FN, Q142](../week-8/week-8-exam-questions.md#da5004_2025T2_ET_FN--q142): which are valid design choices of a transformer language model (learning-rate schedule and normalization type are among them). Derived answer A, B, D and E. This is the only routed question for this topic.
 
 ## 8. The full Transformer data flow
 

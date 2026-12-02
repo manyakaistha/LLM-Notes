@@ -23,6 +23,8 @@ jobs:
         run: uv run scripts/check_render.py
       - name: Crawl the built site
         run: uv run scripts/check_links.py _site
+      - name: Verify published question coverage and source evidence
+        run: uv run scripts/check_extension.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -1,0 +1,9 @@
+Kaplan prediction N=100000000 D=10000000 loss=4.365262 nats/token
+Kaplan prediction N=100000000 D=100000000 loss=3.537651 nats/token
+Dense compute estimate 6ND=5.880e+21 FLOPs
+web: sampled_tokens=500 effective_epochs=0.50
+books: sampled_tokens=300 effective_epochs=3.00
+code: sampled_tokens=200 effective_epochs=1.00
+Exact dedup: input=4 retained=3 normalized_hashes=3
+Three-word shingle Jaccard(doc1,doc3)=0.666667
+PII teaching example: Contact [EMAIL] for details.

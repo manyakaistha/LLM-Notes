@@ -1,0 +1,4 @@
+2025T2 Q2 Q280 additive loss ratio = 0.944546959; rounded = 0.945
+2025T3 Q2 Q116 retained percent = 33.44%
+2026T1 ET AN Q9 processed tokens = 1048.576 billion
+2024T1 Q2 Q141-142 processed tokens = 268435456; A epochs = 268.435456; B epochs = 0.268435456

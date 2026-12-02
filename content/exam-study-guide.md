@@ -8,6 +8,8 @@ tags: [llm/exam-study, llm/moc]
 
 # LLM Exam Study Guide — Weeks 1–4
 
+**For weeks 5–8:** start at [LLM Weeks 5–8 — PYQ Index](weeks-5-8-pyq-index.md). Week 6 has no taught content. Quiz 2 is cumulative through week 8 with the stated emphasis on weeks 5–6; the final/end term is cumulative through week 12 with emphasis on weeks 8–12. Study by tested topic rather than assuming that an exam label determines its week.
+
 **Navigation:** [Knowledge Map](Knowledge-Map.md) · [Question index](exam-question-index.md)
 
 ## Frequency and marks ranking

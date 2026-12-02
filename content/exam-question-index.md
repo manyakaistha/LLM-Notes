@@ -8,6 +8,8 @@ tags: [llm/exam-questions, llm/moc]
 
 # LLM Exam Question Index — Weeks 1–4
 
+**Weeks 5–8 extension:** [LLM Weeks 5–8 — PYQ Index](weeks-5-8-pyq-index.md) contains audited routing and source-linked banks for weeks 5, 7 and 8. The archive labels below preserve the original Weeks 1–4 snapshot; use the extension for the current classification of those weeks. Week 6 has no taught content.
+
 **Navigation:** [Knowledge Map](Knowledge-Map.md) · [Exam study guide](exam-study-guide.md) · [Archive (later weeks)](archive-later-weeks.md) · [How this was checked](how-this-was-checked.md)
 
 Each routed row represents one paper occurrence; repeated questions are intentionally retained. Archive entries remain indexed here with their routing reason.
@@ -52,6 +54,6 @@ Each routed row represents one paper occurrence; repeated questions are intentio
 | 2026T2_Q1_NA | 5 | 3 | 4 | 4 | 0 | 16 |
 | 2026T2_Q2_NA | 0 | 4 | 2 | 1 | 11 | 18 |
 
-## Questions that belong to later weeks
+## Remaining archived questions
 
-Question records outside Weeks 1 to 4 are listed with their routing reason on [Archive: questions that belong to later weeks](archive-later-weeks.md); each id links to the extracted paper.
+The original Weeks 1–4 counts above are a historical snapshot. The model-design question 2025 T2 End Term FN Q142 now belongs to Week 8; use [LLM Weeks 5–8 — PYQ Index](weeks-5-8-pyq-index.md) and the topic browser for current routing. Uncovered records are listed with their routing reason on [Archive: questions outside the published weeks](archive-later-weeks.md); each id links to the extracted paper.

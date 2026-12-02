@@ -83,7 +83,7 @@ GPT-1's worked convention uses $V=40{,}478$, $T_{\max}=512$, $d=768$, $f=3072$ a
 6. **Question:** Calculate GPT-1-shaped token and position table sizes for $V=40{,}478$, $T=512$, $d=768$.  
    **Answer:** $40{,}478\cdot768=31{,}087{,}104$ and $512\cdot768=393{,}216$; total $31{,}480{,}320$.
 7. **Question:** Calculate one FFN's weights and biases for $d=768$, $f=3072$.  
-   **Answer:** Weights $2\cdot768\cdot3072=4{,}722{,}432$; biases $3072+768=3{,}840$; total $4{,}726{,}272$. Twelve blocks have $56{,}669{,}184$.
+   **Answer:** Weights $2\cdot768\cdot3072=4{,}718{,}592$; biases $3072+768=3{,}840$; total $4{,}722{,}432$. Twelve blocks have $56{,}669{,}184$.
 8. **Question:** Why is the output head not counted twice in the executed 116,534,784 total? How many parameters would an untied weight add?  
    **Answer:** It shares the `[40478, 768]` token table, whose transpose produces logits; shared storage is counted once. Untying adds $40{,}478\cdot768=31{,}087{,}104$ weights, assuming no extra bias.
 9. **Question:** If supervised log-likelihood $L_2=-0.7$, LM log-likelihood $L_1=-2$ and $\lambda=0.1$, find the combined objective and equivalent minimized loss.  

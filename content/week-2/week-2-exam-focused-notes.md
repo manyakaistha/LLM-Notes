@@ -44,7 +44,7 @@ Counts below are numbers of routing records with each topic ID, not independent 
 - **Gold versus generated prefix:** [2025 T3 Q1 Q175](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q175) asks for the input at the third prediction after an incorrect second prediction. Teacher forcing supplies the gold previous token, “suis,” not “content.”
 - **Mask a score row:** [2025 T3 Q1 Q176](week-2-exam-questions.md#da5004_2025T3_Q1_NA--q176) gives row `[1, 2, 0, 2]` for token 3; the masked row is `[1, 2, 0, -∞]`, before softmax.
 - **Accounting and normalization:** [2024 T3 Q1 Q277](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q277) specifies a two-layer model and excludes embedding/output and FFN biases; follow those exclusions instead of substituting a library total. [2024 T3 Q1 Q281](week-2-exam-questions.md#da5004_2024T3_Q1_NA--q281) asks for a BatchNorm row sum: compute the specified feature-wise statistics first; row sums are not necessarily zero.
-- **Architecture choices:** [2025 T2 ET FN Q142](week-2-exam-questions.md#da5004_2025T2_ET_FN--q142) asks about valid model design choices. A training or architectural choice can vary; do not treat one original-model setting as the only possible Transformer.
+- **Architecture choices:** [2025 T2 ET FN Q142](../week-8/week-8-exam-questions.md#da5004_2025T2_ET_FN--q142) asks about valid model design choices. A training or architectural choice can vary; do not treat one original-model setting as the only possible Transformer.
 
 ## 3. Formula and shape sheet
 
