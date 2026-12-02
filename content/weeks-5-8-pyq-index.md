@@ -7,6 +7,8 @@ tags: [llm/pyq, llm/revision]
 
 # LLM Weeks 5–8 — PYQ Index
 
+**Quiz 2 essentials:** [Open the curated PYQ study sets](quiz-2-priority-sets.md) for 24 Week 5, 20 Week 7 and 22 Week 8 questions.
+
 **Navigation:** [LLM Knowledge Map](Knowledge-Map.md) · [Earlier banks and source inventory](exam-question-index.md) · [LLM Exam Study Guide — Weeks 1–4](exam-study-guide.md)
 
 Week 6 has no taught content and no question assignments. Every academic question occurrence in all 26 extracted papers is accounted for in the classification ledger. Repeated questions across papers are retained as separate occurrences.

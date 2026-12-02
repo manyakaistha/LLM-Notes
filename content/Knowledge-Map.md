@@ -20,6 +20,8 @@ This map organizes an IIT Madras DA5004-style course for Weeks 1–8, scoped by 
 | 7 | [Week 7: BART, GPT-2 and T5](week-7/week-7-notes.md) | [Week 7 Exam-Focused Notes](week-7/week-7-exam-focused-notes.md) | [Week 7 — Source-linked PYQ Bank](week-7/week-7-exam-questions.md) | How do GPT-2, BART and T5 formulate pre-training and transfer? | Notes and source-linked bank available |
 | 8 | [Week 8 — LLM Landscape, Scaling Laws and Training Data](week-8/week-8-notes.md) | [Week 8 — Exam Revision](week-8/week-8-exam-focused-notes.md) | [Week 8 — Source-linked PYQ Bank](week-8/week-8-exam-questions.md) | How do capacity, data scale and curation interact? | Notes and source-linked bank available |
 
+**Quiz 2:** [Essential PYQ study route](quiz-2-priority-sets.md) · [Week 5](week-5/week-5-quiz-2-essential-pyqs.md) · [Week 7](week-7/week-7-quiz-2-essential-pyqs.md) · [Week 8](week-8/week-8-quiz-2-essential-pyqs.md).
+
 **Weeks 5–8 revision entry point:** [LLM Weeks 5–8 — PYQ Index](weeks-5-8-pyq-index.md) · [LLM Weeks 5–8 — Evidence and Answer Review Ledger](weeks-5-8-needs-review.md). Plain-language guides: [Week 5: Tokenizers Explained Simply](eli12/week-5-eli12.md) · [Week 7 in Plain Language](eli12/week-7-eli12.md) · [Week 8 — Models Need Capacity and Good Reading Material](eli12/week-8-eli12.md).
 
 ## Weekly Topics

@@ -308,6 +308,7 @@ def nav_model(pages: dict[str, Page]):
 
     groups = []
     start = [("START HERE", "Home", "index.html"),
+             ("QUIZ 2", "Essential PYQ study sets", "quiz-2-priority-sets.html"),
              ("WEEKS 5–8", "New notes &amp; PYQ revision hub", "weeks-5-8-pyq-index.html"),
              ("SOURCE CAVEATS", "Answer review ledger", "weeks-5-8-needs-review.html"),
              ("STUDY ROUTE", "Exam study route", "exam-study-guide.html"),
@@ -331,10 +332,11 @@ def nav_model(pages: dict[str, Page]):
         items = []
         for label, rel in (("NOTES", f"week-{n}/week-{n}-notes.md"),
                            ("EXAM GUIDE", f"week-{n}/week-{n}-exam-focused-notes.md"),
+                           ("QUIZ 2", f"week-{n}/week-{n}-quiz-2-essential-pyqs.md"),
                            ("PAST PAPERS", f"week-{n}/week-{n}-exam-questions.md")):
             if has(rel):
                 items.append((label, short_week_title(pages[rel].title) if label == "NOTES" else
-                              ("Learn &amp; prepare" if label == "EXAM GUIDE" else "Questions &amp; worked answers"),
+                              ("Learn &amp; prepare" if label == "EXAM GUIDE" else "Essential PYQs" if label == "QUIZ 2" else "Questions &amp; worked answers"),
                               rel[:-3] + ".html"))
         if items:
             groups.append((f"Week {n}", n, items))
@@ -364,13 +366,13 @@ def render_nav(groups, current_out: str) -> str:
 
 
 def reading_sequence(pages: dict[str, Page]) -> list[str]:
-    seq = ["index.html", "weeks-5-8-pyq-index.html", "weeks-5-8-needs-review.html", "exam-study-guide.html", "past-paper-topics.html", "exam-question-index.html",
+    seq = ["index.html", "quiz-2-priority-sets.html", "weeks-5-8-pyq-index.html", "weeks-5-8-needs-review.html", "exam-study-guide.html", "past-paper-topics.html", "exam-question-index.html",
            "archive-later-weeks.html", "Knowledge-Map.html", "how-this-was-checked.html"]
     if "eli12/eli12-start.md" in pages:
         seq.append("eli12/eli12-start.html")
     seq += [f"eli12/week-{n}-eli12.html" for n in WEEKS if f"eli12/week-{n}-eli12.md" in pages]
     for n in WEEKS:
-        for kind in ("notes", "exam-focused-notes", "exam-questions"):
+        for kind in ("notes", "exam-focused-notes", "quiz-2-essential-pyqs", "exam-questions"):
             rel = f"week-{n}/week-{n}-{kind}.md"
             if rel in pages:
                 seq.append(rel[:-3] + ".html")
@@ -680,7 +682,7 @@ def home_article(pages: dict[str, Page]) -> str:
 <h1>Large Language Models: Notes &amp; Past Papers</h1>
 <p>Weeks 1–5, 7 and 8 of the DA5004 paper series: rigorous notes with runnable code and figures, plain-language guides, and past-year questions with scanned stems and worked answers. Week 6 has no taught content. Use <strong>Ask AI</strong> on any page, section or selected passage to get an explanation.</p>
 <div class="hero-stats"><div><b>{len(WEEKS)}</b><span>weeks of notes</span></div><div><b>{s['occ']}</b><span>past-paper questions</span></div><div><b>{s['topics']}</b><span>topics tracked</span></div><div><b>{s['papers']}</b><span>exam papers archived</span></div><div><b>{s['concepts']}</b><span>concept notes</span></div><div><b>{s['figures']}</b><span>figures</span></div></div>
-<div class="callout callout-tip"><span class="callout-title">New: weeks 5–8 revision</span><p><a href="weeks-5-8-pyq-index.html">Open the revision hub</a> for tokenisation, GPT-2/BART/T5, scaling laws and data pipelines, with 156 topic-classified PYQ occurrences. <a href="weeks-5-8-needs-review.html">Source conflicts and answer qualifications</a> stay visible.</p></div>
+<div class="callout callout-tip"><span class="callout-title">Quiz 2: essential PYQs</span><p><a href="quiz-2-priority-sets.html">Open the curated practice sets</a> for weeks 5, 7 and 8. Each set contains original Quiz 2 questions with worked explanations. <a href="weeks-5-8-needs-review.html">Source conflicts and answer qualifications</a> stay visible.</p></div>
 <h2>Start with a question you want to answer</h2>
 <div class="resource-list">
 <a class="resource-card" href="past-paper-topics.html"><span class="resource-meta">Questions by topic</span><h2>Find every question on a topic</h2><p>Scaled dot-product attention, masked self-attention, parameter counting, beam search, top-p sampling, BERT masking and more. Each topic links to every paper that tested it, with the worked answer; filter by year or hide repeated questions.</p><span class="resource-action">Browse past-paper topics →</span></a>

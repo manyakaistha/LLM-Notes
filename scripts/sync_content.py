@@ -94,6 +94,9 @@ def plan(src: Path) -> dict[str, Path]:
             if not f.exists():
                 sys.exit(f"missing required source file: {f}")
             files[f"week-{n}/week-{n}-{kind}.md"] = f
+        priority = wd / f"week-{n}-quiz-2-essential-pyqs.md"
+        if priority.exists():
+            files[f"week-{n}/week-{n}-quiz-2-essential-pyqs.md"] = priority
         for f in sorted((wd / "assets").glob("*.png")):
             files[f"week-{n}/assets/{f.name}"] = f
         guide = wd / f"week-{n}-eli12.md"
@@ -105,7 +108,7 @@ def plan(src: Path) -> dict[str, Path]:
     for f in sorted((src / "notes" / "concepts").glob("*.md")):
         if f.name not in ("MANIFEST.md", "NOTES.md"):
             files[f"notes/concepts/{f.name}"] = f
-    for name in ("Knowledge-Map.md", "exam-question-index.md", "exam-study-guide.md", "weeks-5-8-pyq-index.md", "weeks-5-8-needs-review.md"):
+    for name in ("Knowledge-Map.md", "exam-question-index.md", "exam-study-guide.md", "weeks-5-8-pyq-index.md", "weeks-5-8-needs-review.md", "quiz-2-priority-sets.md"):
         files[name] = src / name
     eli = src / "eli12"
     if eli.is_dir():

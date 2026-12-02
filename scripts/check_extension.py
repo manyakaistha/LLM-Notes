@@ -67,7 +67,31 @@ def main():
     assert (SITE / "weeks-5-8-needs-review.html").is_file()
     search = json.loads((SITE / "search.json").read_text())
     assert all(any(f"week-{w}/week-{w}-notes.html" in str(item) for item in search) for w in (5, 7, 8))
+    assert (SITE / 'quiz-2-priority-sets.html').is_file()
+    for week,count in ((5,24),(7,20),(8,22)):
+        soup=page(f'week-{week}/week-{week}-quiz-2-essential-pyqs.html')
+        article=soup.select_one('article')
+        anchors=[a for a in article.find_all('a',id=True) if re.fullmatch(r'da5004_\d{4}T\d_Q2_NA--q\d+',a['id'])]
+        assert len(anchors)==count and len({a['id'] for a in anchors})==count,(week,len(anchors))
+        assert len([h for h in article.find_all('h4') if h.get_text(strip=True)=='Worked answer'])==count
+        bank=page(f'week-{week}/week-{week}-exam-questions.html')
+        for anchor in anchors:
+            original=bank.find(id=anchor['id'])
+            assert original,anchor['id']
+            qitem=original.find_parent(class_='qitem')
+            assert qitem and qitem.find('h4',string='Worked answer'),anchor['id']
+            # Each selected entry retains every original scan and shared passage.
+            srcs={img.get('src') for img in qitem.find_all('img')}
+            cursor=anchor.parent
+            section=[]
+            while cursor and getattr(cursor,'name',None)!='hr':
+                section.append(str(cursor));cursor=cursor.find_next_sibling()
+            excerpt=BeautifulSoup(''.join(section),'html.parser')
+            assert srcs <= {img.get('src') for img in excerpt.find_all('img')},anchor['id']
+            if 'Shared passage' in qitem.get_text():
+                assert 'Shared passage' in excerpt.get_text(),anchor['id']
     print("PASS: 396 unique published occurrences + 92 archived = 488; all seven taught weeks, 47 topics, new guides, filters, search and scan-backed corrections present; Week 6 and course PDFs absent.")
+    print('PASS: Quiz 2 practice pages contain 24, 20 and 22 unique Quiz 2 PYQs, each with a worked answer and its original scans and shared passage.')
 
 
 if __name__ == "__main__":
